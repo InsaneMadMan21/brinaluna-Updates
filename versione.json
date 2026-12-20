@@ -1,0 +1,9 @@
+{
+ "build": 2,
+ "nome": "0.6.0",
+ "base": 2,
+ "motore": "4.7",
+ "note": "Prima versione con l'aggiornamento automatico.",
+ "patch": {},
+ "completo": {"windows": "https://github.com/InsaneMadMan21/brinaluna-Updates", "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"}
+}
