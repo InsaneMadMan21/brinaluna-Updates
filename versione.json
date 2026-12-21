@@ -1,19 +1,19 @@
 {
- "build": 5,
- "nome": "0.6.3",
+ "build": 6,
+ "nome": "0.6.4",
  "base": 2,
  "motore": "4.7",
- "note": "Mondo molto più pieno: circa 85 branchi di nemici (300 in tutto) che compaiono vicino a te fuori dalla visuale e spariscono quando ti allontani; gli sconfitti tornano il giorno dopo. Statua: Dormi fino al giorno dopo.",
+ "note": "Niente più attese senza nemici: se giri per un po' senza incontrare nessuno arriva una pattuglia (da fuori visuale, viene verso di te; mai nel villaggio o vicino alle statue). Branchi più fitti, anche appena fuori dal villaggio.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "9e226827df80727f01e566e4e07f905cb9d4d41dd66c074979b0f8c29af11598",
-   "byte": 312132
+   "sha256": "a7b1d565f3c3c3553790765027470861269b6f458e6fb125d40136d1c897504c",
+   "byte": 314340
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "9e226827df80727f01e566e4e07f905cb9d4d41dd66c074979b0f8c29af11598",
-   "byte": 312132
+   "sha256": "a7b1d565f3c3c3553790765027470861269b6f458e6fb125d40136d1c897504c",
+   "byte": 314340
   }
  },
  "completo": {
