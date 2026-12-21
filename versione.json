@@ -1,19 +1,19 @@
 {
- "build": 9,
- "nome": "0.6.7",
+ "build": 10,
+ "nome": "0.6.8",
  "base": 2,
  "motore": "4.7",
- "note": "Il mondo ora si costruisce a blocchi attorno alla valchiria e legge la valle da una mappa disegnata (terreni e colline): stessa valle, caricamento più veloce, pronto per allargarsi",
+ "note": "Prestazioni: sul telefono 60 fotogrammi e grafica media (risoluzione 3D ridotta, meno effetti); opzioni Grafica, FPS e Misuratore; i nemici costano meno della metà al processore",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "d373c8411318d4c72e3854430a5e6758d1a08b7d67ae223f17c547874a471e95",
-   "byte": 404892
+   "sha256": "1b1b68011e90c0d9d66d74e14aa073e26134660f9aa77c034141d372dd8e9f93",
+   "byte": 413400
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "d373c8411318d4c72e3854430a5e6758d1a08b7d67ae223f17c547874a471e95",
-   "byte": 404892
+   "sha256": "1b1b68011e90c0d9d66d74e14aa073e26134660f9aa77c034141d372dd8e9f93",
+   "byte": 413400
   }
  },
  "completo": {
