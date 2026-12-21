@@ -1,19 +1,19 @@
 {
- "build": 7,
- "nome": "0.6.5",
+ "build": 8,
+ "nome": "0.6.6",
  "base": 2,
  "motore": "4.7",
- "note": "Combattimento più fluido: mira assistita (opzione), proiettili che curvano e seguono il terreno, carica dritta sul nemico; prese solo sui nemici storditi con icona, anello del tempo e comandi; i nemici ti circondano e mostrano a terra dove colpiranno",
+ "note": "Combattimento più profondo: schivata ricordata e annullamenti; frecce per i nemici fuori schermo; barra dell'equilibrio (piena = stordito e afferrabile); attacco caricato tenendo premuto Attacco; nemici che ne travolgono altri e sbattono contro i muri; barili esplosivi; nemici d'élite con poteri; nemici che cercano di prenderti alle spalle; energia ogni 10 colpi di fila",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "c7ffed3c3d575325c52cfd7a397e7cdd4f1b94405968c946fabb3df40e7000e4",
-   "byte": 329052
+   "sha256": "ee15fc3c85f7b92e27c51529e08b04d78bbd762df06286f3607e7381366331ae",
+   "byte": 362552
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "c7ffed3c3d575325c52cfd7a397e7cdd4f1b94405968c946fabb3df40e7000e4",
-   "byte": 329052
+   "sha256": "ee15fc3c85f7b92e27c51529e08b04d78bbd762df06286f3607e7381366331ae",
+   "byte": 362552
   }
  },
  "completo": {
