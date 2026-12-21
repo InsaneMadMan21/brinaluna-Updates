@@ -1,9 +1,23 @@
 {
- "build": 2,
- "nome": "0.6.0",
+ "build": 3,
+ "nome": "0.6.1",
  "base": 2,
  "motore": "4.7",
- "note": "Prima versione con l'aggiornamento automatico.",
- "patch": {},
- "completo": {"windows": "https://github.com/InsaneMadMan21/brinaluna-Updates", "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"}
+ "note": "Telefono: abilità equipaggiate in alto (si toccano per aprire la ruota), pulsante Chiudi nello zaino e nel menu di pausa, la ruota si chiude toccando il centro.",
+ "patch": {
+  "windows": {
+   "file": "patch_windows.pck",
+   "sha256": "b631c6257dd406140026ff1bc988b04457c6079721d30eea27359db5c43d44dc",
+   "byte": 92200
+  },
+  "android": {
+   "file": "patch_android.pck",
+   "sha256": "b631c6257dd406140026ff1bc988b04457c6079721d30eea27359db5c43d44dc",
+   "byte": 92200
+  }
+ },
+ "completo": {
+  "windows": "https://github.com/InsaneMadMan21/brinaluna-Updates",
+  "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"
+ }
 }
