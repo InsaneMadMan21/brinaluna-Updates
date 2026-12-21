@@ -1,19 +1,19 @@
 {
- "build": 8,
- "nome": "0.6.6",
+ "build": 9,
+ "nome": "0.6.7",
  "base": 2,
  "motore": "4.7",
- "note": "Combattimento più profondo: schivata ricordata e annullamenti; frecce per i nemici fuori schermo; barra dell'equilibrio (piena = stordito e afferrabile); attacco caricato tenendo premuto Attacco; nemici che ne travolgono altri e sbattono contro i muri; barili esplosivi; nemici d'élite con poteri; nemici che cercano di prenderti alle spalle; energia ogni 10 colpi di fila",
+ "note": "Il mondo ora si costruisce a blocchi attorno alla valchiria e legge la valle da una mappa disegnata (terreni e colline): stessa valle, caricamento più veloce, pronto per allargarsi",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "ee15fc3c85f7b92e27c51529e08b04d78bbd762df06286f3607e7381366331ae",
-   "byte": 362552
+   "sha256": "d373c8411318d4c72e3854430a5e6758d1a08b7d67ae223f17c547874a471e95",
+   "byte": 404892
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "ee15fc3c85f7b92e27c51529e08b04d78bbd762df06286f3607e7381366331ae",
-   "byte": 362552
+   "sha256": "d373c8411318d4c72e3854430a5e6758d1a08b7d67ae223f17c547874a471e95",
+   "byte": 404892
   }
  },
  "completo": {
