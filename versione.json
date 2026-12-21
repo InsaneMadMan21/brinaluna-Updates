@@ -1,21 +1,10 @@
 {
- "build": 10,
- "nome": "0.6.8",
- "base": 2,
+ "build": 11,
+ "nome": "0.7.0",
+ "base": 11,
  "motore": "4.7",
- "note": "Prestazioni: sul telefono 60 fotogrammi e grafica media (risoluzione 3D ridotta, meno effetti); opzioni Grafica, FPS e Misuratore; i nemici costano meno della metà al processore",
- "patch": {
-  "windows": {
-   "file": "patch_windows.pck",
-   "sha256": "1b1b68011e90c0d9d66d74e14aa073e26134660f9aa77c034141d372dd8e9f93",
-   "byte": 413400
-  },
-  "android": {
-   "file": "patch_android.pck",
-   "sha256": "1b1b68011e90c0d9d66d74e14aa073e26134660f9aa77c034141d372dd8e9f93",
-   "byte": 413400
-  }
- },
+ "note": "Base nuova: motore fisico più veloce (Jolt) e vibrazione del telefono. Va reinstallata.",
+ "patch": {},
  "completo": {
   "windows": "https://github.com/InsaneMadMan21/brinaluna-Updates",
   "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"
