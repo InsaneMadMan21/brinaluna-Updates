@@ -1,19 +1,19 @@
 {
- "build": 3,
- "nome": "0.6.1",
+ "build": 4,
+ "nome": "0.6.2",
  "base": 2,
  "motore": "4.7",
- "note": "Telefono: abilità equipaggiate in alto (si toccano per aprire la ruota), pulsante Chiudi nello zaino e nel menu di pausa, la ruota si chiude toccando il centro.",
+ "note": "Comandi a schermo nuovi: stick analogico (flottante o fisso nelle Opzioni; spinto tutto si corre), pulsanti rotondi con icona attorno ad Attacco, pulsante Schivata, Speciale e A distanza mostrano l'abilità e tenuti premuti aprono la ruota. Zaino, Pausa e Audio come icone accanto alla minimappa.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "b631c6257dd406140026ff1bc988b04457c6079721d30eea27359db5c43d44dc",
-   "byte": 92200
+   "sha256": "cd081717dce17ee40a4574b2b861da1c85d10d9e6e0dc7b2d4259d77cbd65052",
+   "byte": 204468
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "b631c6257dd406140026ff1bc988b04457c6079721d30eea27359db5c43d44dc",
-   "byte": 92200
+   "sha256": "cd081717dce17ee40a4574b2b861da1c85d10d9e6e0dc7b2d4259d77cbd65052",
+   "byte": 204468
   }
  },
  "completo": {
