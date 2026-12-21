@@ -1,19 +1,19 @@
 {
- "build": 12,
- "nome": "0.7.1",
+ "build": 13,
+ "nome": "0.7.2",
  "base": 11,
  "motore": "4.7",
- "note": "Il mondo si allarga: ora si esplora tutta la regione di Brinaluna, con fiumi, laghi, ponti, boschi e prati. Ogni zona ha la sua musica, i paesi quella del villaggio e i dungeon una musica cupa.",
+ "note": "Nel mondo compaiono i luoghi: la città di Altamura con le mura sull'isola, la Rocca del Guado, il Borgo del Mulino, la fattoria, la villa del Barone, l'arena, cerchi di pietre, accampamenti, il cimitero e gli ingressi dei dungeon (ancora in costruzione).",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "98826b76857d25d9005ed51ef0d5e3e196a3ef326f49a71ba996d378a620d739",
-   "byte": 699072
+   "sha256": "bb23c9eb22addb87699f315495eb084e8571bfd2f5960a3d7266c70b3e80e372",
+   "byte": 732220
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "98826b76857d25d9005ed51ef0d5e3e196a3ef326f49a71ba996d378a620d739",
-   "byte": 699072
+   "sha256": "bb23c9eb22addb87699f315495eb084e8571bfd2f5960a3d7266c70b3e80e372",
+   "byte": 732220
   }
  },
  "completo": {
