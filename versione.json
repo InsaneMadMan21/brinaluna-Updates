@@ -1,19 +1,19 @@
 {
- "build": 6,
- "nome": "0.6.4",
+ "build": 7,
+ "nome": "0.6.5",
  "base": 2,
  "motore": "4.7",
- "note": "Niente più attese senza nemici: se giri per un po' senza incontrare nessuno arriva una pattuglia (da fuori visuale, viene verso di te; mai nel villaggio o vicino alle statue). Branchi più fitti, anche appena fuori dal villaggio.",
+ "note": "Combattimento più fluido: mira assistita (opzione), proiettili che curvano e seguono il terreno, carica dritta sul nemico; prese solo sui nemici storditi con icona, anello del tempo e comandi; i nemici ti circondano e mostrano a terra dove colpiranno",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "a7b1d565f3c3c3553790765027470861269b6f458e6fb125d40136d1c897504c",
-   "byte": 314340
+   "sha256": "c7ffed3c3d575325c52cfd7a397e7cdd4f1b94405968c946fabb3df40e7000e4",
+   "byte": 329052
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "a7b1d565f3c3c3553790765027470861269b6f458e6fb125d40136d1c897504c",
-   "byte": 314340
+   "sha256": "c7ffed3c3d575325c52cfd7a397e7cdd4f1b94405968c946fabb3df40e7000e4",
+   "byte": 329052
   }
  },
  "completo": {
