@@ -1,19 +1,19 @@
 {
- "build": 4,
- "nome": "0.6.2",
+ "build": 5,
+ "nome": "0.6.3",
  "base": 2,
  "motore": "4.7",
- "note": "Comandi a schermo nuovi: stick analogico (flottante o fisso nelle Opzioni; spinto tutto si corre), pulsanti rotondi con icona attorno ad Attacco, pulsante Schivata, Speciale e A distanza mostrano l'abilità e tenuti premuti aprono la ruota. Zaino, Pausa e Audio come icone accanto alla minimappa.",
+ "note": "Mondo molto più pieno: circa 85 branchi di nemici (300 in tutto) che compaiono vicino a te fuori dalla visuale e spariscono quando ti allontani; gli sconfitti tornano il giorno dopo. Statua: Dormi fino al giorno dopo.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "cd081717dce17ee40a4574b2b861da1c85d10d9e6e0dc7b2d4259d77cbd65052",
-   "byte": 204468
+   "sha256": "9e226827df80727f01e566e4e07f905cb9d4d41dd66c074979b0f8c29af11598",
+   "byte": 312132
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "cd081717dce17ee40a4574b2b861da1c85d10d9e6e0dc7b2d4259d77cbd65052",
-   "byte": 204468
+   "sha256": "9e226827df80727f01e566e4e07f905cb9d4d41dd66c074979b0f8c29af11598",
+   "byte": 312132
   }
  },
  "completo": {
