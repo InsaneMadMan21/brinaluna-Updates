@@ -1,10 +1,21 @@
 {
- "build": 11,
- "nome": "0.7.0",
+ "build": 12,
+ "nome": "0.7.1",
  "base": 11,
  "motore": "4.7",
- "note": "Base nuova: motore fisico più veloce (Jolt) e vibrazione del telefono. Va reinstallata.",
- "patch": {},
+ "note": "Il mondo si allarga: ora si esplora tutta la regione di Brinaluna, con fiumi, laghi, ponti, boschi e prati. Ogni zona ha la sua musica, i paesi quella del villaggio e i dungeon una musica cupa.",
+ "patch": {
+  "windows": {
+   "file": "patch_windows.pck",
+   "sha256": "98826b76857d25d9005ed51ef0d5e3e196a3ef326f49a71ba996d378a620d739",
+   "byte": 699072
+  },
+  "android": {
+   "file": "patch_android.pck",
+   "sha256": "98826b76857d25d9005ed51ef0d5e3e196a3ef326f49a71ba996d378a620d739",
+   "byte": 699072
+  }
+ },
  "completo": {
   "windows": "https://github.com/InsaneMadMan21/brinaluna-Updates",
   "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"
