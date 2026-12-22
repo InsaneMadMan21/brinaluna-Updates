@@ -1,19 +1,19 @@
 {
- "build": 15,
- "nome": "0.7.4",
+ "build": 16,
+ "nome": "0.7.5",
  "base": 11,
  "motore": "4.7",
- "note": "I dungeon sono aperti: nove sotterranei (grotte, cripte, covi e le fogne di Altamura), ognuno con stanze, grate, una stanza nascosta col forziere e un capo in fondo. Strade più libere, un ponte su ogni fiume che una strada attraversa, branchi con al massimo un nemico che tira da lontano.",
+ "note": "Capi dei dungeon un po' meno duri e l'ingresso delle Fogne di Altamura spostato in mezzo alla città.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "9cfaa1defd4d69104ea6cfe60969e9e46dcfdf883d325c2525918687de1467ab",
-   "byte": 2203600
+   "sha256": "0a0212752733f32149ad87fff2a44dce513374e040750db74d9b9d977c548330",
+   "byte": 2203760
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "9cfaa1defd4d69104ea6cfe60969e9e46dcfdf883d325c2525918687de1467ab",
-   "byte": 2203600
+   "sha256": "0a0212752733f32149ad87fff2a44dce513374e040750db74d9b9d977c548330",
+   "byte": 2203760
   }
  },
  "completo": {
