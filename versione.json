@@ -1,19 +1,19 @@
 {
- "build": 22,
- "nome": "0.7.11",
+ "build": 23,
+ "nome": "0.7.12",
  "base": 11,
  "motore": "4.7",
- "note": "Animazioni migliorate: i nemici corrono invece di camminare veloci, i piedi non scivolano, partenze e fermate più morbide, il corpo si inclina in curva e la testa segue chi hai davanti.",
+ "note": "Corretto un problema importante: cinque tipi di nemici (calabrone, vedetta, lottatore, monaco e demone) erano invisibili e immobili nel gioco installato. Ora si vedono e combattono.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "1d15ee037d3161648a0380b5d42210effe20a40ff943584cfdf3055721f9a7b1",
-   "byte": 2418108
+   "sha256": "f51ae902c0d3c6cf0d2582a4f6ae7da4782b494527f2b0ba9de500b5f8983de3",
+   "byte": 16385920
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "1d15ee037d3161648a0380b5d42210effe20a40ff943584cfdf3055721f9a7b1",
-   "byte": 2418108
+   "sha256": "f51ae902c0d3c6cf0d2582a4f6ae7da4782b494527f2b0ba9de500b5f8983de3",
+   "byte": 16385920
   }
  },
  "completo": {
