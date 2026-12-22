@@ -1,19 +1,19 @@
 {
- "build": 14,
- "nome": "0.7.3",
+ "build": 15,
+ "nome": "0.7.4",
  "base": 11,
  "motore": "4.7",
- "note": "Nemici più equilibrati: vicino a Brinaluna branchi piccoli e deboli, i più forti solo lontano, e il livello sale piano zona dopo zona. Nemici in tutto il mondo, una statua per zona e la mappa disegnata che si scopre esplorando (zoom e trascinamento).",
+ "note": "I dungeon sono aperti: nove sotterranei (grotte, cripte, covi e le fogne di Altamura), ognuno con stanze, grate, una stanza nascosta col forziere e un capo in fondo. Strade più libere, un ponte su ogni fiume che una strada attraversa, branchi con al massimo un nemico che tira da lontano.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "92efe47e357940d997a7ee8bafc72246cec27067e4b807311e083d063502be21",
-   "byte": 2173080
+   "sha256": "9cfaa1defd4d69104ea6cfe60969e9e46dcfdf883d325c2525918687de1467ab",
+   "byte": 2203600
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "92efe47e357940d997a7ee8bafc72246cec27067e4b807311e083d063502be21",
-   "byte": 2173080
+   "sha256": "9cfaa1defd4d69104ea6cfe60969e9e46dcfdf883d325c2525918687de1467ab",
+   "byte": 2203600
   }
  },
  "completo": {
