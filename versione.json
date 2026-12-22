@@ -1,19 +1,19 @@
 {
- "build": 17,
- "nome": "0.7.6",
+ "build": 18,
+ "nome": "0.7.7",
  "base": 11,
  "motore": "4.7",
- "note": "Diagnostica delle prestazioni (Opzioni, Diagnostica): registra dove e perché il gioco rallenta e manda il rapporto con un pulsante. Corretto: ora si salva anche alle statue dei dungeon.",
+ "note": "I nemici ora ti trovano: niente più pattuglie, branchi più grandi e più vicini tra loro, e se resti senza combattere il branco più vicino ti viene incontro. Corretto il campo dei banditi che a volte era vuoto.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "e1920e37f8b29282075093863c3a6dca30e6404a85ba19c3ecbd72a10b6af5aa",
-   "byte": 2341420
+   "sha256": "d69622c66f6e69a62946d5685ae2b6cc231e9c9689cc1806d790d39d0d6fae82",
+   "byte": 2347600
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "e1920e37f8b29282075093863c3a6dca30e6404a85ba19c3ecbd72a10b6af5aa",
-   "byte": 2341420
+   "sha256": "d69622c66f6e69a62946d5685ae2b6cc231e9c9689cc1806d790d39d0d6fae82",
+   "byte": 2347600
   }
  },
  "completo": {
