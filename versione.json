@@ -1,19 +1,19 @@
 {
- "build": 20,
- "nome": "0.7.9",
+ "build": 21,
+ "nome": "0.7.10",
  "base": 11,
  "motore": "4.7",
- "note": "Alle statue ora si apre la mappa: tocca una statua per andarci. Sotto la mappa ci sono i pulsanti per riposare.",
+ "note": "Corrette le grate dei dungeon che restavano chiuse: i nemici non finiscono più fuori dalle stanze, e davanti a una grata chiusa si legge quanti ne restano.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "051180a441dd29bad5a7ebf7bf8361b9dabf789d55623050ccce3b91bafe47ff",
-   "byte": 2395304
+   "sha256": "664c796f4ef50750d73fe484b17850257731bea6938850528b873881a804791f",
+   "byte": 2398920
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "051180a441dd29bad5a7ebf7bf8361b9dabf789d55623050ccce3b91bafe47ff",
-   "byte": 2395304
+   "sha256": "664c796f4ef50750d73fe484b17850257731bea6938850528b873881a804791f",
+   "byte": 2398920
   }
  },
  "completo": {
