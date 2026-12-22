@@ -1,19 +1,19 @@
 {
- "build": 21,
- "nome": "0.7.10",
+ "build": 22,
+ "nome": "0.7.11",
  "base": 11,
  "motore": "4.7",
- "note": "Corrette le grate dei dungeon che restavano chiuse: i nemici non finiscono più fuori dalle stanze, e davanti a una grata chiusa si legge quanti ne restano.",
+ "note": "Animazioni migliorate: i nemici corrono invece di camminare veloci, i piedi non scivolano, partenze e fermate più morbide, il corpo si inclina in curva e la testa segue chi hai davanti.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "664c796f4ef50750d73fe484b17850257731bea6938850528b873881a804791f",
-   "byte": 2398920
+   "sha256": "1d15ee037d3161648a0380b5d42210effe20a40ff943584cfdf3055721f9a7b1",
+   "byte": 2418108
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "664c796f4ef50750d73fe484b17850257731bea6938850528b873881a804791f",
-   "byte": 2398920
+   "sha256": "1d15ee037d3161648a0380b5d42210effe20a40ff943584cfdf3055721f9a7b1",
+   "byte": 2418108
   }
  },
  "completo": {
