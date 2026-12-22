@@ -1,19 +1,19 @@
 {
- "build": 18,
- "nome": "0.7.7",
+ "build": 19,
+ "nome": "0.7.8",
  "base": 11,
  "motore": "4.7",
- "note": "I nemici ora ti trovano: niente più pattuglie, branchi più grandi e più vicini tra loro, e se resti senza combattere il branco più vicino ti viene incontro. Corretto il campo dei banditi che a volte era vuoto.",
+ "note": "Corretto il salvataggio: ora si salva sempre alle statue, dal menu e chiudendo il gioco, anche con nemici attorno, e da solo ogni minuto circa.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "d69622c66f6e69a62946d5685ae2b6cc231e9c9689cc1806d790d39d0d6fae82",
-   "byte": 2347600
+   "sha256": "5cd7f725ac1daedc4b40ac9c3fae3631370161228f1e6d4ed523f7f51f166e18",
+   "byte": 2372668
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "d69622c66f6e69a62946d5685ae2b6cc231e9c9689cc1806d790d39d0d6fae82",
-   "byte": 2347600
+   "sha256": "5cd7f725ac1daedc4b40ac9c3fae3631370161228f1e6d4ed523f7f51f166e18",
+   "byte": 2372668
   }
  },
  "completo": {
