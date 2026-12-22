@@ -1,19 +1,19 @@
 {
- "build": 16,
- "nome": "0.7.5",
+ "build": 17,
+ "nome": "0.7.6",
  "base": 11,
  "motore": "4.7",
- "note": "Capi dei dungeon un po' meno duri e l'ingresso delle Fogne di Altamura spostato in mezzo alla città.",
+ "note": "Diagnostica delle prestazioni (Opzioni, Diagnostica): registra dove e perché il gioco rallenta e manda il rapporto con un pulsante. Corretto: ora si salva anche alle statue dei dungeon.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "0a0212752733f32149ad87fff2a44dce513374e040750db74d9b9d977c548330",
-   "byte": 2203760
+   "sha256": "e1920e37f8b29282075093863c3a6dca30e6404a85ba19c3ecbd72a10b6af5aa",
+   "byte": 2341420
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "0a0212752733f32149ad87fff2a44dce513374e040750db74d9b9d977c548330",
-   "byte": 2203760
+   "sha256": "e1920e37f8b29282075093863c3a6dca30e6404a85ba19c3ecbd72a10b6af5aa",
+   "byte": 2341420
   }
  },
  "completo": {
