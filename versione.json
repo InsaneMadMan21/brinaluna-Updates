@@ -1,19 +1,19 @@
 {
- "build": 19,
- "nome": "0.7.8",
+ "build": 20,
+ "nome": "0.7.9",
  "base": 11,
  "motore": "4.7",
- "note": "Corretto il salvataggio: ora si salva sempre alle statue, dal menu e chiudendo il gioco, anche con nemici attorno, e da solo ogni minuto circa.",
+ "note": "Alle statue ora si apre la mappa: tocca una statua per andarci. Sotto la mappa ci sono i pulsanti per riposare.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "5cd7f725ac1daedc4b40ac9c3fae3631370161228f1e6d4ed523f7f51f166e18",
-   "byte": 2372668
+   "sha256": "051180a441dd29bad5a7ebf7bf8361b9dabf789d55623050ccce3b91bafe47ff",
+   "byte": 2395304
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "5cd7f725ac1daedc4b40ac9c3fae3631370161228f1e6d4ed523f7f51f166e18",
-   "byte": 2372668
+   "sha256": "051180a441dd29bad5a7ebf7bf8361b9dabf789d55623050ccce3b91bafe47ff",
+   "byte": 2395304
   }
  },
  "completo": {
