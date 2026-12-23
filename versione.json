@@ -1,19 +1,19 @@
 {
- "build": 26,
- "nome": "0.7.15",
+ "build": 27,
+ "nome": "0.7.16",
  "base": 11,
  "motore": "4.7",
- "note": "Ogni tipo di arma ha la sua combo: pugnale, spada corta e randello, armi a due mani, bacchette, bastone. Nuove anche guardia, parata e scia dei colpi.",
+ "note": "La valchiria beve le pozioni anche camminando, sguaina l'arma quando un nemico si avvicina e la ripone dopo, si china ad aprire i forzieri.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "0dd01119b9e5c27fad8d35a459692d8991ccb0cc8b8933bccd40871b95179aef",
-   "byte": 17647708
+   "sha256": "a69a980c8476608b7bf658ff89e1113afab8ab1e50c7c7862e0040548c385ec9",
+   "byte": 17663344
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "0dd01119b9e5c27fad8d35a459692d8991ccb0cc8b8933bccd40871b95179aef",
-   "byte": 17647708
+   "sha256": "a69a980c8476608b7bf658ff89e1113afab8ab1e50c7c7862e0040548c385ec9",
+   "byte": 17663344
   }
  },
  "completo": {
