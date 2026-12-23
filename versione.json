@@ -1,19 +1,19 @@
 {
- "build": 30,
- "nome": "0.7.19",
+ "build": 31,
+ "nome": "0.7.20",
  "base": 11,
  "motore": "4.7",
- "note": "I nemici ora aggirano muri, file di tronchi e angoli invece di restarci contro. Entrando in un dungeon la sua statua si attiva da sola: se cadi lì dentro riparti dall'ingresso.",
+ "note": "I dungeon finiti si ripopolano il giorno dopo: nemici al tuo livello, un capo e un forziere finale con un'arma almeno rara. Corretto: anelli, amuleti, stivali e diademi trovati nei dungeon andavano persi; chi li aveva gia trovati li ritrova.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "e6886e54d7147b5e73d9418fdd83f50c8bba19792254865abd682a5e44aedd5b",
-   "byte": 18404064
+   "sha256": "6e6957355190c9718abc430bf1d9575c49b2fc220218e8d58104a71425d8a3e1",
+   "byte": 18427248
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "e6886e54d7147b5e73d9418fdd83f50c8bba19792254865abd682a5e44aedd5b",
-   "byte": 18404064
+   "sha256": "6e6957355190c9718abc430bf1d9575c49b2fc220218e8d58104a71425d8a3e1",
+   "byte": 18427248
   }
  },
  "completo": {
