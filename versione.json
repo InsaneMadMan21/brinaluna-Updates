@@ -1,19 +1,19 @@
 {
- "build": 23,
- "nome": "0.7.12",
+ "build": 24,
+ "nome": "0.7.13",
  "base": 11,
  "motore": "4.7",
- "note": "Corretto un problema importante: cinque tipi di nemici (calabrone, vedetta, lottatore, monaco e demone) erano invisibili e immobili nel gioco installato. Ora si vedono e combattono.",
+ "note": "Animazioni nuove per tutti i nemici: attacchi diversi, passi di lato e all'indietro, sei modi di cadere sconfitti. Chi aspetta il suo turno ora ti gira attorno.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "f51ae902c0d3c6cf0d2582a4f6ae7da4782b494527f2b0ba9de500b5f8983de3",
-   "byte": 16385920
+   "sha256": "b9b335d42c99fdea6f3c7ee604a58a0a73a5e39346962637ec58911b19d8bef0",
+   "byte": 17017628
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "f51ae902c0d3c6cf0d2582a4f6ae7da4782b494527f2b0ba9de500b5f8983de3",
-   "byte": 16385920
+   "sha256": "b9b335d42c99fdea6f3c7ee604a58a0a73a5e39346962637ec58911b19d8bef0",
+   "byte": 17017628
   }
  },
  "completo": {
