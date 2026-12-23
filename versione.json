@@ -1,19 +1,19 @@
 {
- "build": 35,
- "nome": "0.7.24",
+ "build": 36,
+ "nome": "0.7.25",
  "base": 11,
  "motore": "4.7",
- "note": "Missione nuova: Acqua nera, sulla riva del lago a ovest (parla con Bastiano al capanno). Dialoghi con risposte a scelta e più modi di finirla. La ricompensa si sceglie. Il diario raccoglie gli indizi e la mappa segna la zona. La freccia della missione ora è spenta: si riaccende dalle opzioni.",
+ "note": "Tre missioni nuove. L'eco della luna: chiedi a Lirio. La campana d'argento: un'indagine ad Altamura, da Ottavia. Il Re dei Ladri: il seguito di Acqua nera, si comincia da Bastiano. In piazza ad Altamura ora ci sono quattro personaggi. Corretto: la zona di Acqua nera sulla mappa era nel posto sbagliato.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "1971388807aae434a25de6e44531fa5509a42d6327b24f720d08a567488bd1e6",
-   "byte": 17761076
+   "sha256": "aeeef0869f2fe389b18c89fc03e03655bfa45e89f7dc772c025048f9474f56b6",
+   "byte": 17789140
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "1971388807aae434a25de6e44531fa5509a42d6327b24f720d08a567488bd1e6",
-   "byte": 17761076
+   "sha256": "aeeef0869f2fe389b18c89fc03e03655bfa45e89f7dc772c025048f9474f56b6",
+   "byte": 17789140
   }
  },
  "completo": {
