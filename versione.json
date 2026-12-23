@@ -1,19 +1,19 @@
 {
- "build": 31,
- "nome": "0.7.20",
+ "build": 32,
+ "nome": "0.7.21",
  "base": 11,
  "motore": "4.7",
- "note": "I dungeon finiti si ripopolano il giorno dopo: nemici al tuo livello, un capo e un forziere finale con un'arma almeno rara. Corretto: anelli, amuleti, stivali e diademi trovati nei dungeon andavano persi; chi li aveva gia trovati li ritrova.",
+ "note": "Nuova opzione Luminosità (menu Opzioni). Sul telefono i dungeon sono più chiari: più luce di fondo e un lume che segue la valchiria. Menu Opzioni riordinato: la lista dei tasti si legge di nuovo.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "6e6957355190c9718abc430bf1d9575c49b2fc220218e8d58104a71425d8a3e1",
-   "byte": 18427248
+   "sha256": "60adbf4ac079810a2a41dbf55a61295513aa3b88e2b6256a6282fa98a39726f4",
+   "byte": 18434884
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "6e6957355190c9718abc430bf1d9575c49b2fc220218e8d58104a71425d8a3e1",
-   "byte": 18427248
+   "sha256": "60adbf4ac079810a2a41dbf55a61295513aa3b88e2b6256a6282fa98a39726f4",
+   "byte": 18434884
   }
  },
  "completo": {
