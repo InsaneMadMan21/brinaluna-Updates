@@ -1,19 +1,19 @@
 {
- "build": 34,
- "nome": "0.7.23",
+ "build": 35,
+ "nome": "0.7.24",
  "base": 11,
  "motore": "4.7",
- "note": "Il villaggio si chiama Brinaluna dappertutto: statua, dialoghi, diario e menu.",
+ "note": "Missione nuova: Acqua nera, sulla riva del lago a ovest (parla con Bastiano al capanno). Dialoghi con risposte a scelta e più modi di finirla. La ricompensa si sceglie. Il diario raccoglie gli indizi e la mappa segna la zona. La freccia della missione ora è spenta: si riaccende dalle opzioni.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "9997c501470d4f2ef8c4427b8e8ab02500d8b43e7a7b704f52c1641b06d06669",
-   "byte": 17706260
+   "sha256": "1971388807aae434a25de6e44531fa5509a42d6327b24f720d08a567488bd1e6",
+   "byte": 17761076
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "9997c501470d4f2ef8c4427b8e8ab02500d8b43e7a7b704f52c1641b06d06669",
-   "byte": 17706260
+   "sha256": "1971388807aae434a25de6e44531fa5509a42d6327b24f720d08a567488bd1e6",
+   "byte": 17761076
   }
  },
  "completo": {
