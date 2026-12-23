@@ -1,19 +1,19 @@
 {
- "build": 29,
- "nome": "0.7.18",
+ "build": 30,
+ "nome": "0.7.19",
  "base": 11,
  "motore": "4.7",
- "note": "Anche Velvet ha la sua giornata: sistema il banco, porta le casse dal carro, si siede a chiacchierare e di notte tiene la lanterna. Ti vende la merce ovunque sia.",
+ "note": "I nemici ora aggirano muri, file di tronchi e angoli invece di restarci contro. Entrando in un dungeon la sua statua si attiva da sola: se cadi lì dentro riparti dall'ingresso.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "33d8bf4000140e27d26410aed8682221d0b87aaab2083cea960906c147d592e0",
-   "byte": 18400992
+   "sha256": "e6886e54d7147b5e73d9418fdd83f50c8bba19792254865abd682a5e44aedd5b",
+   "byte": 18404064
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "33d8bf4000140e27d26410aed8682221d0b87aaab2083cea960906c147d592e0",
-   "byte": 18400992
+   "sha256": "e6886e54d7147b5e73d9418fdd83f50c8bba19792254865abd682a5e44aedd5b",
+   "byte": 18404064
   }
  },
  "completo": {
