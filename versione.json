@@ -1,19 +1,19 @@
 {
- "build": 28,
- "nome": "0.7.17",
+ "build": 29,
+ "nome": "0.7.18",
  "base": 11,
  "motore": "4.7",
- "note": "Gli abitanti di Brinaluna vivono: passeggiano, lavorano, pregano, ballano, siedono e di notte girano con la lanterna. I banditi stanno seduti attorno al fuoco finché non ti vedono. Corrette le braccia della valchiria in tutte le animazioni nuove.",
+ "note": "Anche Velvet ha la sua giornata: sistema il banco, porta le casse dal carro, si siede a chiacchierare e di notte tiene la lanterna. Ti vende la merce ovunque sia.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "5fcc348874a8d12fed11e6f63a66eaa0ccea808adc5464177be288f3f970d0d5",
-   "byte": 18050244
+   "sha256": "33d8bf4000140e27d26410aed8682221d0b87aaab2083cea960906c147d592e0",
+   "byte": 18400992
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "5fcc348874a8d12fed11e6f63a66eaa0ccea808adc5464177be288f3f970d0d5",
-   "byte": 18050244
+   "sha256": "33d8bf4000140e27d26410aed8682221d0b87aaab2083cea960906c147d592e0",
+   "byte": 18400992
   }
  },
  "completo": {
