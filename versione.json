@@ -1,19 +1,19 @@
 {
- "build": 33,
- "nome": "0.7.22",
+ "build": 34,
+ "nome": "0.7.23",
  "base": 11,
  "motore": "4.7",
- "note": "Mappa nuova, fatta fotografando dall'alto il mondo vero, con nomi e ingressi dei dungeon. Ponti corretti: uniscono tutti due sponde. La telecamera non si abbassa più sui ponti. Dungeon: non si passa più oltre i muri, nemmeno i nemici scagliati. Altamura ha più case, Villa del Barone e Fattoria dei Corvi hanno la loro.",
+ "note": "Il villaggio si chiama Brinaluna dappertutto: statua, dialoghi, diario e menu.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "7ec54199134a3ac0e44567605fefa7a9a7fde49ce159b8ca7b5db88fa7b2dda1",
-   "byte": 17695912
+   "sha256": "9997c501470d4f2ef8c4427b8e8ab02500d8b43e7a7b704f52c1641b06d06669",
+   "byte": 17706260
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "7ec54199134a3ac0e44567605fefa7a9a7fde49ce159b8ca7b5db88fa7b2dda1",
-   "byte": 17695912
+   "sha256": "9997c501470d4f2ef8c4427b8e8ab02500d8b43e7a7b704f52c1641b06d06669",
+   "byte": 17706260
   }
  },
  "completo": {
