@@ -1,19 +1,19 @@
 {
- "build": 32,
- "nome": "0.7.21",
+ "build": 33,
+ "nome": "0.7.22",
  "base": 11,
  "motore": "4.7",
- "note": "Nuova opzione Luminosità (menu Opzioni). Sul telefono i dungeon sono più chiari: più luce di fondo e un lume che segue la valchiria. Menu Opzioni riordinato: la lista dei tasti si legge di nuovo.",
+ "note": "Mappa nuova, fatta fotografando dall'alto il mondo vero, con nomi e ingressi dei dungeon. Ponti corretti: uniscono tutti due sponde. La telecamera non si abbassa più sui ponti. Dungeon: non si passa più oltre i muri, nemmeno i nemici scagliati. Altamura ha più case, Villa del Barone e Fattoria dei Corvi hanno la loro.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "60adbf4ac079810a2a41dbf55a61295513aa3b88e2b6256a6282fa98a39726f4",
-   "byte": 18434884
+   "sha256": "7ec54199134a3ac0e44567605fefa7a9a7fde49ce159b8ca7b5db88fa7b2dda1",
+   "byte": 17695912
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "60adbf4ac079810a2a41dbf55a61295513aa3b88e2b6256a6282fa98a39726f4",
-   "byte": 18434884
+   "sha256": "7ec54199134a3ac0e44567605fefa7a9a7fde49ce159b8ca7b5db88fa7b2dda1",
+   "byte": 17695912
   }
  },
  "completo": {
