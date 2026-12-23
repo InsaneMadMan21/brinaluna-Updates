@@ -1,19 +1,19 @@
 {
- "build": 24,
- "nome": "0.7.13",
+ "build": 25,
+ "nome": "0.7.14",
  "base": 11,
  "motore": "4.7",
- "note": "Animazioni nuove per tutti i nemici: attacchi diversi, passi di lato e all'indietro, sei modi di cadere sconfitti. Chi aspetta il suo turno ora ti gira attorno.",
+ "note": "Animazioni nuove della valchiria: passo e corsa, combo a mani nude con raffica e montante, calcio girato, salto, capriola, parata, cadute e sconfitte. Movimenti nuovi anche per il Seraph.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "b9b335d42c99fdea6f3c7ee604a58a0a73a5e39346962637ec58911b19d8bef0",
-   "byte": 17017628
+   "sha256": "dbba5f089591b74427784fd1a5dd3d5dbebdaaf79ea528beda3165a76203c594",
+   "byte": 17603724
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "b9b335d42c99fdea6f3c7ee604a58a0a73a5e39346962637ec58911b19d8bef0",
-   "byte": 17017628
+   "sha256": "dbba5f089591b74427784fd1a5dd3d5dbebdaaf79ea528beda3165a76203c594",
+   "byte": 17603724
   }
  },
  "completo": {
