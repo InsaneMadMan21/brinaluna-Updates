@@ -1,19 +1,19 @@
 {
- "build": 50,
- "nome": "0.7.39",
+ "build": 51,
+ "nome": "0.7.40",
  "base": 11,
  "motore": "4.7",
- "note": "Le voci dei primi sette personaggi (Falco, Mirela, Velvet, Eydis, Ottavia, Nina, Corva). Nei dialoghi, dopo una scelta, la valchiria dice prima la sua risposta e poi parla l'altro. Volume delle voci nelle Opzioni.",
+ "note": "La Tana dei goblin è tutta nuova: un villaggio sotto terra con un fiume, tre strade per arrivare a Mastrozanna, un tamburo d'allarme, un prigioniero e un ponte da abbassare.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "d44671f4dd95bbbd51033d3d3bcc9c814e6b976af8a7e8f98d08ce947e390b64",
-   "byte": 27914540
+   "sha256": "79914e77d5f4a1c21af9e2ddf29124d905b964ff9006b274ccc11d317e9646a2",
+   "byte": 28587524
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "d44671f4dd95bbbd51033d3d3bcc9c814e6b976af8a7e8f98d08ce947e390b64",
-   "byte": 27914540
+   "sha256": "79914e77d5f4a1c21af9e2ddf29124d905b964ff9006b274ccc11d317e9646a2",
+   "byte": 28587524
   }
  },
  "completo": {
