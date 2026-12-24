@@ -1,19 +1,19 @@
 {
- "build": 45,
- "nome": "0.7.34",
+ "build": 46,
+ "nome": "0.7.35",
  "base": 11,
  "motore": "4.7",
- "note": "Musiche: all'aperto e nei dungeon suonano solo quelle d'ambiente, con più varietà tra le zone. I boss hanno le loro due.",
+ "note": "Interfaccia nuova: inventario, personaggio, abilità, diario, mappa, opzioni, negozio e schermata di gioco rifatti. Tolti i barili esplosivi.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "ae4971ee46154a1a8d2d65e8616ce14092f3b7a2b7a5ad3eb23132b9a515d8ad",
-   "byte": 19357276
+   "sha256": "db585a5a2179ceb9a84af6c2958890fd697f891938d4d8b14908c5649892e834",
+   "byte": 20368692
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "ae4971ee46154a1a8d2d65e8616ce14092f3b7a2b7a5ad3eb23132b9a515d8ad",
-   "byte": 19357276
+   "sha256": "db585a5a2179ceb9a84af6c2958890fd697f891938d4d8b14908c5649892e834",
+   "byte": 20368692
   }
  },
  "completo": {
