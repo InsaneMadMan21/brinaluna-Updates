@@ -1,19 +1,19 @@
 {
- "build": 48,
- "nome": "0.7.37",
+ "build": 49,
+ "nome": "0.7.38",
  "base": 11,
  "motore": "4.7",
- "note": "Sistema di party: compagni che seguono e combattono, cambio personaggio con Z, croce del controller o tocco sul tondo. Nell'arena di addestramento c'è una compagna di prova da reclutare.",
+ "note": "Gli effetti a terra (onde, aura, cerchio del bersaglio, avvisi dei nemici) seguono la forma del terreno: sui pendii non vengono più tagliati.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "ffb3b87a87ddd786dea37650d0d6aaede6bb74d532e2190c59d4e3a61506261c",
-   "byte": 20444524
+   "sha256": "72c4d8acca77e527ebe4e687cfc5d3e5fb653d554bef9658cd8fdc1070356d5c",
+   "byte": 20464840
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "ffb3b87a87ddd786dea37650d0d6aaede6bb74d532e2190c59d4e3a61506261c",
-   "byte": 20444524
+   "sha256": "72c4d8acca77e527ebe4e687cfc5d3e5fb653d554bef9658cd8fdc1070356d5c",
+   "byte": 20464840
   }
  },
  "completo": {
