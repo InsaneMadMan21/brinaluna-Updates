@@ -1,19 +1,19 @@
 {
- "build": 44,
- "nome": "0.7.33",
+ "build": 45,
+ "nome": "0.7.34",
  "base": 11,
  "motore": "4.7",
- "note": "Correzione dei comandi su PC: i tasti nuovi valgono anche per chi li aveva cambiati (i vecchi restano come alternativi), Esc apre sempre la pausa, da ferma la valchiria si gira verso il mouse.",
+ "note": "Musiche: all'aperto e nei dungeon suonano solo quelle d'ambiente, con più varietà tra le zone. I boss hanno le loro due.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "9a4879852c5b28b213569803b7bc993d645a827bb40ad0a34d8d3edb4d584052",
-   "byte": 19357036
+   "sha256": "ae4971ee46154a1a8d2d65e8616ce14092f3b7a2b7a5ad3eb23132b9a515d8ad",
+   "byte": 19357276
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "9a4879852c5b28b213569803b7bc993d645a827bb40ad0a34d8d3edb4d584052",
-   "byte": 19357036
+   "sha256": "ae4971ee46154a1a8d2d65e8616ce14092f3b7a2b7a5ad3eb23132b9a515d8ad",
+   "byte": 19357276
   }
  },
  "completo": {
