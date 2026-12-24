@@ -1,19 +1,19 @@
 {
- "build": 38,
- "nome": "0.7.27",
+ "build": 39,
+ "nome": "0.7.28",
  "base": 11,
  "motore": "4.7",
- "note": "Combattimento più dinamico. I colpi seguono lo stick anche a metà: si può spazzare ad arco e colpire chi sta dietro. Il colpo si carica anche durante la combo. In scatto, in corsa e in aria si attacca con l'arma, se ce l'hai. La scia segue davvero lama, pugni e calci. Suoni d'impatto nuovi. Corsa più naturale.",
+ "note": "Le missioni di Mirela e di Lirio sono tutte nuove: tre modi per risolverle, due personaggi nuovi e una verità da scoprire. Cinque statue nuove nei posti più lontani. Sui ponti non si resta più incastrati contro le spallette. Le fontane hanno l'acqua che cade. Il Seraph ha la scia vera dei suoi colpi, e la sua barra non finisce più sotto le abilità.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "998b2532c66f98012099f33832c8773cd35d47374cf828cda4bdf8253263b328",
-   "byte": 18099096
+   "sha256": "06ee9642b535d1e108d0770dc1eb262686b1ce63f6221f4697c773e1a124d0e4",
+   "byte": 18110856
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "998b2532c66f98012099f33832c8773cd35d47374cf828cda4bdf8253263b328",
-   "byte": 18099096
+   "sha256": "06ee9642b535d1e108d0770dc1eb262686b1ce63f6221f4697c773e1a124d0e4",
+   "byte": 18110856
   }
  },
  "completo": {
