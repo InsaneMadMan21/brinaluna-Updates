@@ -1,19 +1,19 @@
 {
- "build": 43,
- "nome": "0.7.32",
+ "build": 44,
+ "nome": "0.7.33",
  "base": 11,
  "motore": "4.7",
- "note": "Comandi su PC: gli attacchi vanno verso il mouse. Clic sinistro attacca, clic destro para, Maiusc schiva, F azione, E ruota, G corsa, Q speciale, R a distanza. Nelle opzioni si possono assegnare anche i pulsanti del mouse.",
+ "note": "Correzione dei comandi su PC: i tasti nuovi valgono anche per chi li aveva cambiati (i vecchi restano come alternativi), Esc apre sempre la pausa, da ferma la valchiria si gira verso il mouse.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "26ba544e93104148fc1f7aebf92c995760534f72262412e97c52946286ecf003",
-   "byte": 19356016
+   "sha256": "9a4879852c5b28b213569803b7bc993d645a827bb40ad0a34d8d3edb4d584052",
+   "byte": 19357036
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "26ba544e93104148fc1f7aebf92c995760534f72262412e97c52946286ecf003",
-   "byte": 19356016
+   "sha256": "9a4879852c5b28b213569803b7bc993d645a827bb40ad0a34d8d3edb4d584052",
+   "byte": 19357036
   }
  },
  "completo": {
