@@ -1,19 +1,19 @@
 {
- "build": 41,
- "nome": "0.7.30",
+ "build": 42,
+ "nome": "0.7.31",
  "base": 11,
  "motore": "4.7",
- "note": "La valchiria non resta più bloccata contro gli spigoli, come quello del carretto del mercato: ora ci scivola attorno.",
+ "note": "La valle nuova: mondo ridisegnato, borgo di Brinaluna più grande, cinque ponti, tornanti e posti segreti da scoprire. Personaggi e missioni sono gli stessi, in posti nuovi. Chi aveva salvato all'aperto riparte dall'ultima statua.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "739ecb1a03c8ed3f6969163d11894bf349237fa9e2e8ecd43e1079c9e8faae6c",
-   "byte": 18118404
+   "sha256": "e4a6aad0c568d5f141a284012113a3476b5d1e41513fc397414f5c26eafb1a57",
+   "byte": 19338652
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "739ecb1a03c8ed3f6969163d11894bf349237fa9e2e8ecd43e1079c9e8faae6c",
-   "byte": 18118404
+   "sha256": "e4a6aad0c568d5f141a284012113a3476b5d1e41513fc397414f5c26eafb1a57",
+   "byte": 19338652
   }
  },
  "completo": {
