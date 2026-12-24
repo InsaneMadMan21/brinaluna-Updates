@@ -1,19 +1,19 @@
 {
- "build": 49,
- "nome": "0.7.38",
+ "build": 50,
+ "nome": "0.7.39",
  "base": 11,
  "motore": "4.7",
- "note": "Gli effetti a terra (onde, aura, cerchio del bersaglio, avvisi dei nemici) seguono la forma del terreno: sui pendii non vengono più tagliati.",
+ "note": "Le voci dei primi sette personaggi (Falco, Mirela, Velvet, Eydis, Ottavia, Nina, Corva). Nei dialoghi, dopo una scelta, la valchiria dice prima la sua risposta e poi parla l'altro. Volume delle voci nelle Opzioni.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "72c4d8acca77e527ebe4e687cfc5d3e5fb653d554bef9658cd8fdc1070356d5c",
-   "byte": 20464840
+   "sha256": "d44671f4dd95bbbd51033d3d3bcc9c814e6b976af8a7e8f98d08ce947e390b64",
+   "byte": 27914540
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "72c4d8acca77e527ebe4e687cfc5d3e5fb653d554bef9658cd8fdc1070356d5c",
-   "byte": 20464840
+   "sha256": "d44671f4dd95bbbd51033d3d3bcc9c814e6b976af8a7e8f98d08ce947e390b64",
+   "byte": 27914540
   }
  },
  "completo": {
