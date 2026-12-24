@@ -1,19 +1,19 @@
 {
- "build": 40,
- "nome": "0.7.29",
+ "build": 41,
+ "nome": "0.7.30",
  "base": 11,
  "motore": "4.7",
- "note": "Corrette le missioni di Mirela e di Lirio: alla consegna erbe e semi non restano più nello zaino, Lirio ricorda di avere confessato, e il diario non consiglia più una strada chiusa. Sistemate due battute.",
+ "note": "La valchiria non resta più bloccata contro gli spigoli, come quello del carretto del mercato: ora ci scivola attorno.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "3ee40ea75db53bab41e8372da9be1174e3d52d78bf357a453eefb60fc3471ec6",
-   "byte": 18118468
+   "sha256": "739ecb1a03c8ed3f6969163d11894bf349237fa9e2e8ecd43e1079c9e8faae6c",
+   "byte": 18118404
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "3ee40ea75db53bab41e8372da9be1174e3d52d78bf357a453eefb60fc3471ec6",
-   "byte": 18118468
+   "sha256": "739ecb1a03c8ed3f6969163d11894bf349237fa9e2e8ecd43e1079c9e8faae6c",
+   "byte": 18118404
   }
  },
  "completo": {
