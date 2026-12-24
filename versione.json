@@ -1,19 +1,19 @@
 {
- "build": 46,
- "nome": "0.7.35",
+ "build": 47,
+ "nome": "0.7.36",
  "base": 11,
  "motore": "4.7",
- "note": "Interfaccia nuova: inventario, personaggio, abilità, diario, mappa, opzioni, negozio e schermata di gioco rifatti. Tolti i barili esplosivi.",
+ "note": "Animazioni della Valchiria più fluide: corsa, curve, combo, salto, parata, cadute, incantesimi e risveglio alla statua.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "db585a5a2179ceb9a84af6c2958890fd697f891938d4d8b14908c5649892e834",
-   "byte": 20368692
+   "sha256": "470124478dc41492c50de38795548e0629a313cda311c3cf432673f5e74aeef7",
+   "byte": 20375508
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "db585a5a2179ceb9a84af6c2958890fd697f891938d4d8b14908c5649892e834",
-   "byte": 20368692
+   "sha256": "470124478dc41492c50de38795548e0629a313cda311c3cf432673f5e74aeef7",
+   "byte": 20375508
   }
  },
  "completo": {
