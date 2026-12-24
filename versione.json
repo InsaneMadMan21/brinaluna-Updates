@@ -1,19 +1,19 @@
 {
- "build": 37,
- "nome": "0.7.26",
+ "build": 38,
+ "nome": "0.7.27",
  "base": 11,
  "motore": "4.7",
- "note": "Schermate di caricamento con la barra. La schiena non resta più piegata dopo salti e capriole, e lo scatto è più dritto. L'ascia si impugna nel verso giusto. Pose da fermo e corse adatte a ogni arma; le armi pesanti si portano in spalla. Cadendo da un punto alto si cade davvero.",
+ "note": "Combattimento più dinamico. I colpi seguono lo stick anche a metà: si può spazzare ad arco e colpire chi sta dietro. Il colpo si carica anche durante la combo. In scatto, in corsa e in aria si attacca con l'arma, se ce l'hai. La scia segue davvero lama, pugni e calci. Suoni d'impatto nuovi. Corsa più naturale.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "48394bf375acaefec17be037e76e6f50322fcf80b2f4b88293535d931712cfcc",
-   "byte": 17817456
+   "sha256": "998b2532c66f98012099f33832c8773cd35d47374cf828cda4bdf8253263b328",
+   "byte": 18099096
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "48394bf375acaefec17be037e76e6f50322fcf80b2f4b88293535d931712cfcc",
-   "byte": 17817456
+   "sha256": "998b2532c66f98012099f33832c8773cd35d47374cf828cda4bdf8253263b328",
+   "byte": 18099096
   }
  },
  "completo": {
