@@ -1,19 +1,19 @@
 {
- "build": 42,
- "nome": "0.7.31",
+ "build": 43,
+ "nome": "0.7.32",
  "base": 11,
  "motore": "4.7",
- "note": "La valle nuova: mondo ridisegnato, borgo di Brinaluna più grande, cinque ponti, tornanti e posti segreti da scoprire. Personaggi e missioni sono gli stessi, in posti nuovi. Chi aveva salvato all'aperto riparte dall'ultima statua.",
+ "note": "Comandi su PC: gli attacchi vanno verso il mouse. Clic sinistro attacca, clic destro para, Maiusc schiva, F azione, E ruota, G corsa, Q speciale, R a distanza. Nelle opzioni si possono assegnare anche i pulsanti del mouse.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "e4a6aad0c568d5f141a284012113a3476b5d1e41513fc397414f5c26eafb1a57",
-   "byte": 19338652
+   "sha256": "26ba544e93104148fc1f7aebf92c995760534f72262412e97c52946286ecf003",
+   "byte": 19356016
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "e4a6aad0c568d5f141a284012113a3476b5d1e41513fc397414f5c26eafb1a57",
-   "byte": 19338652
+   "sha256": "26ba544e93104148fc1f7aebf92c995760534f72262412e97c52946286ecf003",
+   "byte": 19356016
   }
  },
  "completo": {
