@@ -1,19 +1,19 @@
 {
- "build": 47,
- "nome": "0.7.36",
+ "build": 48,
+ "nome": "0.7.37",
  "base": 11,
  "motore": "4.7",
- "note": "Animazioni della Valchiria più fluide: corsa, curve, combo, salto, parata, cadute, incantesimi e risveglio alla statua.",
+ "note": "Sistema di party: compagni che seguono e combattono, cambio personaggio con Z, croce del controller o tocco sul tondo. Nell'arena di addestramento c'è una compagna di prova da reclutare.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "470124478dc41492c50de38795548e0629a313cda311c3cf432673f5e74aeef7",
-   "byte": 20375508
+   "sha256": "ffb3b87a87ddd786dea37650d0d6aaede6bb74d532e2190c59d4e3a61506261c",
+   "byte": 20444524
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "470124478dc41492c50de38795548e0629a313cda311c3cf432673f5e74aeef7",
-   "byte": 20375508
+   "sha256": "ffb3b87a87ddd786dea37650d0d6aaede6bb74d532e2190c59d4e3a61506261c",
+   "byte": 20444524
   }
  },
  "completo": {
