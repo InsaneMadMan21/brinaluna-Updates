@@ -1,19 +1,19 @@
 {
- "build": 63,
- "nome": "0.7.52",
+ "build": 64,
+ "nome": "0.7.53",
  "base": 11,
  "motore": "4.7",
- "note": "La missione seguita resta sempre in vista e si può spegnere dal Diario. Il cerchio del livello si illumina quando hai punti da dare: cliccalo o toccalo per assegnarli.",
+ "note": "Tutti i personaggi dei dialoghi ora hanno la voce: 640 battute su 640. Il volume delle voci si regola nelle Opzioni.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "6c194c9cb32b74b30b9681e7f7322748ac8bdf288c0cd989103214e13d3c06ce",
-   "byte": 34224552
+   "sha256": "af819e244b9d98b913a58369d394f103fe1f16c8cbd6a69960ea5829938cc44b",
+   "byte": 51661160
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "6c194c9cb32b74b30b9681e7f7322748ac8bdf288c0cd989103214e13d3c06ce",
-   "byte": 34224552
+   "sha256": "af819e244b9d98b913a58369d394f103fe1f16c8cbd6a69960ea5829938cc44b",
+   "byte": 51661160
   }
  },
  "completo": {
