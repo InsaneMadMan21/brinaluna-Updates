@@ -1,19 +1,19 @@
 {
- "build": 59,
- "nome": "0.7.48",
+ "build": 60,
+ "nome": "0.7.49",
  "base": 11,
  "motore": "4.7",
- "note": "Effetti nuovi per aure, cure, abilità speciali, attacchi dei nemici e dei capi. Su PC c'è il puntatore del mouse disegnato, che diventa dorato sui pulsanti.",
+ "note": "La Valchiria ha capelli e tunica che si muovono davvero quando corre, salta e cambia direzione (solo su PC).",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "bcc8cc8b0a1af3104f1d7c2f17e87d10c3474104fae31fe98807a27899ea805c",
-   "byte": 32951512
+   "sha256": "a2ed201ca2e0d825a199c02bc9cd026cd2a2877b9bba79451bdf7f4c4a50c197",
+   "byte": 34183484
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "bcc8cc8b0a1af3104f1d7c2f17e87d10c3474104fae31fe98807a27899ea805c",
-   "byte": 32951512
+   "sha256": "a2ed201ca2e0d825a199c02bc9cd026cd2a2877b9bba79451bdf7f4c4a50c197",
+   "byte": 34183484
   }
  },
  "completo": {
