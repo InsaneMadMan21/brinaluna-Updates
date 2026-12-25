@@ -1,19 +1,19 @@
 {
- "build": 51,
- "nome": "0.7.40",
+ "build": 52,
+ "nome": "0.7.41",
  "base": 11,
  "motore": "4.7",
- "note": "La Tana dei goblin è tutta nuova: un villaggio sotto terra con un fiume, tre strade per arrivare a Mastrozanna, un tamburo d'allarme, un prigioniero e un ponte da abbassare.",
+ "note": "La Miniera abbandonata è tutta nuova: un carrello da lanciare sui binari, una fonderia da spegnere, una frana da far cadere e una galleria nascosta.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "79914e77d5f4a1c21af9e2ddf29124d905b964ff9006b274ccc11d317e9646a2",
-   "byte": 28587524
+   "sha256": "fc3527798c383009ed9de8e1f22308623cfaf00a78315efebe8b9779cdc53c94",
+   "byte": 29320044
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "79914e77d5f4a1c21af9e2ddf29124d905b964ff9006b274ccc11d317e9646a2",
-   "byte": 28587524
+   "sha256": "fc3527798c383009ed9de8e1f22308623cfaf00a78315efebe8b9779cdc53c94",
+   "byte": 29320044
   }
  },
  "completo": {
