@@ -1,19 +1,19 @@
 {
- "build": 57,
- "nome": "0.7.46",
+ "build": 58,
+ "nome": "0.7.47",
  "base": 11,
  "motore": "4.7",
- "note": "Effetti visivi nuovi per colpi, parate, schivate, magie, Nova e stati come fuoco e veleno. Il bonus della parata perfetta ora scade dopo poco più di un secondo.",
+ "note": "Il colpo caricato fa più male quanto più lo tieni: poco durante la carica, molto a carica piena. Solo la carica piena butta a terra, rompe le corazze e arriva più lontano.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "96548cfa3cc58d66933c315939bed57b16df7297f5f5a13c075b70274e2c351a",
-   "byte": 32924976
+   "sha256": "dfc40f815588bd5dc964f57106e9e2e046f8b60f59011d4c4e542f3a5c2e885d",
+   "byte": 32925440
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "96548cfa3cc58d66933c315939bed57b16df7297f5f5a13c075b70274e2c351a",
-   "byte": 32924976
+   "sha256": "dfc40f815588bd5dc964f57106e9e2e046f8b60f59011d4c4e542f3a5c2e885d",
+   "byte": 32925440
   }
  },
  "completo": {
