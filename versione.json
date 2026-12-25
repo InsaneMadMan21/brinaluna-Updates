@@ -1,19 +1,19 @@
 {
- "build": 53,
- "nome": "0.7.42",
+ "build": 54,
+ "nome": "0.7.43",
  "base": 11,
  "motore": "4.7",
- "note": "Due dungeon tutti nuovi: le Catacombe della cappella, con i nomi perduti da ritrovare, i custodi e una parete che si apre, e l'Antro del Bosco Fosco, con la pozza a specchio, i bozzoli e le copie della Tessitrice.",
+ "note": "Altri due dungeon tutti nuovi: la Grotta dei contrabbandieri, con la gru che fa da ponte e le casse del quartiermastro, e le Fogne di Altamura, con la ruota delle chiuse che svuota una vasca e ne riempie un'altra.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "aa00fc3d3d3401ab02bc383c35809b204e5344a3b0d936b7386ac8654a478055",
-   "byte": 30213888
+   "sha256": "ff4930a9a6fade6a0166860de38146d14367634f95794f848d28868f14c90f14",
+   "byte": 31130544
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "aa00fc3d3d3401ab02bc383c35809b204e5344a3b0d936b7386ac8654a478055",
-   "byte": 30213888
+   "sha256": "ff4930a9a6fade6a0166860de38146d14367634f95794f848d28868f14c90f14",
+   "byte": 31130544
   }
  },
  "completo": {
