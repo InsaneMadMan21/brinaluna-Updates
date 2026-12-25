@@ -1,19 +1,19 @@
 {
- "build": 66,
- "nome": "0.7.55",
+ "build": 67,
+ "nome": "0.7.56",
  "base": 11,
  "motore": "4.7",
- "note": "Voci in combattimento: la valchiria, i nemici e i capi gridano, attaccano e reagiscono ai colpi. Il volume delle voci si regola nelle Opzioni.",
+ "note": "Il nuovo modello della Valchiria arriva anche su Android, con capelli e gonna che si muovono.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "2b89781124ee29b0b8d603861113e7bbd59c0941b4fc517c72e9fd9b1e6a6e42",
-   "byte": 73727220
+   "sha256": "5b1806af55ddf072cf74d662cc9428bc4a5a78efa1cdc65a1e7d6ab6c3bc9dcf",
+   "byte": 73728804
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "2b89781124ee29b0b8d603861113e7bbd59c0941b4fc517c72e9fd9b1e6a6e42",
-   "byte": 73727220
+   "sha256": "5b1806af55ddf072cf74d662cc9428bc4a5a78efa1cdc65a1e7d6ab6c3bc9dcf",
+   "byte": 73728804
   }
  },
  "completo": {
