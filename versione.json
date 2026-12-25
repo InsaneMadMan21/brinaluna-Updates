@@ -1,19 +1,19 @@
 {
- "build": 58,
- "nome": "0.7.47",
+ "build": 59,
+ "nome": "0.7.48",
  "base": 11,
  "motore": "4.7",
- "note": "Il colpo caricato fa più male quanto più lo tieni: poco durante la carica, molto a carica piena. Solo la carica piena butta a terra, rompe le corazze e arriva più lontano.",
+ "note": "Effetti nuovi per aure, cure, abilità speciali, attacchi dei nemici e dei capi. Su PC c'è il puntatore del mouse disegnato, che diventa dorato sui pulsanti.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "dfc40f815588bd5dc964f57106e9e2e046f8b60f59011d4c4e542f3a5c2e885d",
-   "byte": 32925440
+   "sha256": "bcc8cc8b0a1af3104f1d7c2f17e87d10c3474104fae31fe98807a27899ea805c",
+   "byte": 32951512
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "dfc40f815588bd5dc964f57106e9e2e046f8b60f59011d4c4e542f3a5c2e885d",
-   "byte": 32925440
+   "sha256": "bcc8cc8b0a1af3104f1d7c2f17e87d10c3474104fae31fe98807a27899ea805c",
+   "byte": 32951512
   }
  },
  "completo": {
