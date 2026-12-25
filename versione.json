@@ -1,19 +1,19 @@
 {
- "build": 62,
- "nome": "0.7.51",
+ "build": 63,
+ "nome": "0.7.52",
  "base": 11,
  "motore": "4.7",
- "note": "Ogni casa di Brinaluna ha una stanza tutta sua, con il nome sulla porta. In sei case c'è qualcosa da usare.",
+ "note": "La missione seguita resta sempre in vista e si può spegnere dal Diario. Il cerchio del livello si illumina quando hai punti da dare: cliccalo o toccalo per assegnarli.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "1195c5a2e236b49270583351f1186dd9adb1df85656df2e946825537d94c0f6a",
-   "byte": 34223400
+   "sha256": "6c194c9cb32b74b30b9681e7f7322748ac8bdf288c0cd989103214e13d3c06ce",
+   "byte": 34224552
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "1195c5a2e236b49270583351f1186dd9adb1df85656df2e946825537d94c0f6a",
-   "byte": 34223400
+   "sha256": "6c194c9cb32b74b30b9681e7f7322748ac8bdf288c0cd989103214e13d3c06ce",
+   "byte": 34224552
   }
  },
  "completo": {
