@@ -1,19 +1,19 @@
 {
- "build": 61,
- "nome": "0.7.50",
+ "build": 62,
+ "nome": "0.7.51",
  "base": 11,
  "motore": "4.7",
- "note": "Si può entrare nelle 22 case di Brinaluna, e quando esci da un dungeon il gioco riparte subito, senza la lunga attesa.",
+ "note": "Ogni casa di Brinaluna ha una stanza tutta sua, con il nome sulla porta. In sei case c'è qualcosa da usare.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "e3864408182e1ec55df3f6819228c635f0f3a33680e2ef4f2ac263f83e180f03",
-   "byte": 34208088
+   "sha256": "1195c5a2e236b49270583351f1186dd9adb1df85656df2e946825537d94c0f6a",
+   "byte": 34223400
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "e3864408182e1ec55df3f6819228c635f0f3a33680e2ef4f2ac263f83e180f03",
-   "byte": 34208088
+   "sha256": "1195c5a2e236b49270583351f1186dd9adb1df85656df2e946825537d94c0f6a",
+   "byte": 34223400
   }
  },
  "completo": {
