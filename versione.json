@@ -1,19 +1,19 @@
 {
- "build": 54,
- "nome": "0.7.43",
+ "build": 55,
+ "nome": "0.7.44",
  "base": 11,
  "motore": "4.7",
- "note": "Altri due dungeon tutti nuovi: la Grotta dei contrabbandieri, con la gru che fa da ponte e le casse del quartiermastro, e le Fogne di Altamura, con la ruota delle chiuse che svuota una vasca e ne riempie un'altra.",
+ "note": "Corretti i nemici che scattavano sul posto con decine di punti esclamativi: se li porti lontano da casa ora ci tornano davvero, e se li colpisci mentre se ne vanno si girano e combattono.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "ff4930a9a6fade6a0166860de38146d14367634f95794f848d28868f14c90f14",
-   "byte": 31130544
+   "sha256": "e741ee2f2f20e0c49a8e6f9a05a228c7ce6051c92f8c7aedce47468a665f27c2",
+   "byte": 31130752
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "ff4930a9a6fade6a0166860de38146d14367634f95794f848d28868f14c90f14",
-   "byte": 31130544
+   "sha256": "e741ee2f2f20e0c49a8e6f9a05a228c7ce6051c92f8c7aedce47468a665f27c2",
+   "byte": 31130752
   }
  },
  "completo": {
