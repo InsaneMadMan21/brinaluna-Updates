@@ -1,19 +1,19 @@
 {
- "build": 52,
- "nome": "0.7.41",
+ "build": 53,
+ "nome": "0.7.42",
  "base": 11,
  "motore": "4.7",
- "note": "La Miniera abbandonata è tutta nuova: un carrello da lanciare sui binari, una fonderia da spegnere, una frana da far cadere e una galleria nascosta.",
+ "note": "Due dungeon tutti nuovi: le Catacombe della cappella, con i nomi perduti da ritrovare, i custodi e una parete che si apre, e l'Antro del Bosco Fosco, con la pozza a specchio, i bozzoli e le copie della Tessitrice.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "fc3527798c383009ed9de8e1f22308623cfaf00a78315efebe8b9779cdc53c94",
-   "byte": 29320044
+   "sha256": "aa00fc3d3d3401ab02bc383c35809b204e5344a3b0d936b7386ac8654a478055",
+   "byte": 30213888
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "fc3527798c383009ed9de8e1f22308623cfaf00a78315efebe8b9779cdc53c94",
-   "byte": 29320044
+   "sha256": "aa00fc3d3d3401ab02bc383c35809b204e5344a3b0d936b7386ac8654a478055",
+   "byte": 30213888
   }
  },
  "completo": {
