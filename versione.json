@@ -1,19 +1,19 @@
 {
- "build": 65,
- "nome": "0.7.54",
+ "build": 66,
+ "nome": "0.7.55",
  "base": 11,
  "motore": "4.7",
- "note": "Nuovo modello della Valchiria su PC: viso, capelli, gonna di piume e materiali rifatti, con le stesse animazioni.",
+ "note": "Voci in combattimento: la valchiria, i nemici e i capi gridano, attaccano e reagiscono ai colpi. Il volume delle voci si regola nelle Opzioni.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "0c5f576341afd707c8fcc70df832ad6c05e136b803c863f7e169d49d47d71973",
-   "byte": 68211600
+   "sha256": "2b89781124ee29b0b8d603861113e7bbd59c0941b4fc517c72e9fd9b1e6a6e42",
+   "byte": 73727220
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "0c5f576341afd707c8fcc70df832ad6c05e136b803c863f7e169d49d47d71973",
-   "byte": 68211600
+   "sha256": "2b89781124ee29b0b8d603861113e7bbd59c0941b4fc517c72e9fd9b1e6a6e42",
+   "byte": 73727220
   }
  },
  "completo": {
