@@ -1,19 +1,19 @@
 {
- "build": 72,
- "nome": "0.7.61",
+ "build": 73,
+ "nome": "0.7.62",
  "base": 11,
  "motore": "4.7",
- "note": "Ora il colpo si carica anche camminando e correndo.",
+ "note": "Il gioco è più leggero: ombre, interfaccia, particelle e farfalle lavorano solo quando serve. L'aspetto non cambia.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "1417a381c168b50f78e409baf27f27b28355693eaf663fcfc21eea285a3b13a3",
-   "byte": 73747732
+   "sha256": "64a5f780a78b916d5f11ecd202cd90885981863b73288a09fe122989479f17d3",
+   "byte": 73759104
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "1417a381c168b50f78e409baf27f27b28355693eaf663fcfc21eea285a3b13a3",
-   "byte": 73747732
+   "sha256": "64a5f780a78b916d5f11ecd202cd90885981863b73288a09fe122989479f17d3",
+   "byte": 73759104
   }
  },
  "completo": {
