@@ -1,33 +1,33 @@
 {
- "build": 75,
- "nome": "0.7.64",
+ "build": 76,
+ "nome": "0.7.65",
  "base": 11,
  "motore": "4.7",
- "note": "Il terreno è più leggero in qualità media e bassa, con lo stesso aspetto. La valle si apre un po' prima.",
+ "note": "I capelli e la gonna della Valchiria non vengono più attraversati da braccia e gambe in corsa. Da ferma le mani restano fuori dalle piume. Con un nemico addosso parte la combo invece del balzo in avanti.",
  "patch": {
   "windows": {
-   "file": "ponte_75.pck",
+   "file": "ponte_76.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_75.pck",
+   "file": "ponte_76.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_75.pck",
-   "sha256": "36188d9ef0d8d3c5284933a13635c76c7c470d0374c238637ef64a1734f65ea1",
-   "byte": 74064844,
-   "elenco": "patch_windows_75.txt"
+   "file": "patch_windows_76.pck",
+   "sha256": "2127347c3ea63802381d4b1c794318058cdbd2756e71638ee19b9aaef9349c2e",
+   "byte": 74068428,
+   "elenco": "patch_windows_76.txt"
   },
   "android": {
-   "file": "patch_android_75.pck",
-   "sha256": "36188d9ef0d8d3c5284933a13635c76c7c470d0374c238637ef64a1734f65ea1",
-   "byte": 74064844,
-   "elenco": "patch_android_75.txt"
+   "file": "patch_android_76.pck",
+   "sha256": "2127347c3ea63802381d4b1c794318058cdbd2756e71638ee19b9aaef9349c2e",
+   "byte": 74068428,
+   "elenco": "patch_android_76.txt"
   }
  },
  "completo": {
