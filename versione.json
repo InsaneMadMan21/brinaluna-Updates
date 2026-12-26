@@ -1,19 +1,19 @@
 {
- "build": 69,
- "nome": "0.7.58",
+ "build": 70,
+ "nome": "0.7.59",
  "base": 11,
  "motore": "4.7",
- "note": "In corsa gli stivali della Valchiria non attraversano più la gonna e i capelli si scostano dalle braccia, su PC e telefono.",
+ "note": "La gonna della Valchiria resta più bassa in corsa e nei salti i piedi non la attraversano più. I piedi poggiano piatti e seguono pendii e gradini. I nemici che scendono dalle colline cadono a terra, invece di restare sospesi e colpire dall'alto.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "be244b1b90b6b14ae0fdd4e19337503629027ee247e6e9ae6c44d2b950e8d5e3",
-   "byte": 73731028
+   "sha256": "20b08491635bc93b47e27154c0f8a278c0211ab42fa5d740c281484ea904f422",
+   "byte": 73743996
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "be244b1b90b6b14ae0fdd4e19337503629027ee247e6e9ae6c44d2b950e8d5e3",
-   "byte": 73731028
+   "sha256": "20b08491635bc93b47e27154c0f8a278c0211ab42fa5d740c281484ea904f422",
+   "byte": 73743996
   }
  },
  "completo": {
