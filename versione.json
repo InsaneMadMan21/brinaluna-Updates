@@ -1,19 +1,19 @@
 {
- "build": 70,
- "nome": "0.7.59",
+ "build": 71,
+ "nome": "0.7.60",
  "base": 11,
  "motore": "4.7",
- "note": "La gonna della Valchiria resta più bassa in corsa e nei salti i piedi non la attraversano più. I piedi poggiano piatti e seguono pendii e gradini. I nemici che scendono dalle colline cadono a terra, invece di restare sospesi e colpire dall'alto.",
+ "note": "I piedi di nemici e abitanti ora poggiano piatti a terra. Da vicino i nemici seguono anche pendii e gradini.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "20b08491635bc93b47e27154c0f8a278c0211ab42fa5d740c281484ea904f422",
-   "byte": 73743996
+   "sha256": "a6997605784d42d66377178e76064a24d894426e5e7f2b0c789584210a247e1f",
+   "byte": 73746468
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "20b08491635bc93b47e27154c0f8a278c0211ab42fa5d740c281484ea904f422",
-   "byte": 73743996
+   "sha256": "a6997605784d42d66377178e76064a24d894426e5e7f2b0c789584210a247e1f",
+   "byte": 73746468
   }
  },
  "completo": {
