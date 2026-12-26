@@ -1,19 +1,33 @@
 {
- "build": 73,
- "nome": "0.7.62",
+ "build": 74,
+ "nome": "0.7.63",
  "base": 11,
  "motore": "4.7",
- "note": "Il gioco è più leggero: ombre, interfaccia, particelle e farfalle lavorano solo quando serve. L'aspetto non cambia.",
+ "note": "Gli aggiornamenti funzionano anche con una connessione lenta: riprendono da dove erano e scaricano solo i file cambiati. Meno scatti attraversando la valle; acqua più leggera in qualità media e bassa.",
  "patch": {
   "windows": {
-   "file": "patch_windows.pck",
-   "sha256": "64a5f780a78b916d5f11ecd202cd90885981863b73288a09fe122989479f17d3",
-   "byte": 73759104
+   "file": "ponte_74.pck",
+   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
+   "byte": 15332
   },
   "android": {
-   "file": "patch_android.pck",
-   "sha256": "64a5f780a78b916d5f11ecd202cd90885981863b73288a09fe122989479f17d3",
-   "byte": 73759104
+   "file": "ponte_74.pck",
+   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
+   "byte": 15332
+  }
+ },
+ "intera": {
+  "windows": {
+   "file": "patch_windows_74.pck",
+   "sha256": "e285cceb2590837d228c8e6b2c2e35d7264dc548460086cbfa18ae5211541077",
+   "byte": 73795276,
+   "elenco": "patch_windows_74.txt"
+  },
+  "android": {
+   "file": "patch_android_74.pck",
+   "sha256": "e285cceb2590837d228c8e6b2c2e35d7264dc548460086cbfa18ae5211541077",
+   "byte": 73795276,
+   "elenco": "patch_android_74.txt"
   }
  },
  "completo": {
