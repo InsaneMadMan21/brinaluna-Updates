@@ -1,33 +1,33 @@
 {
- "build": 76,
- "nome": "0.7.65",
+ "build": 77,
+ "nome": "0.7.66",
  "base": 11,
  "motore": "4.7",
- "note": "I capelli e la gonna della Valchiria non vengono più attraversati da braccia e gambe in corsa. Da ferma le mani restano fuori dalle piume. Con un nemico addosso parte la combo invece del balzo in avanti.",
+ "note": "Le mani impugnano bene le armi: spadone e pugnale sul manico, tirapugni e cestus sul pugno, armi dei goblin ben strette in mano.",
  "patch": {
   "windows": {
-   "file": "ponte_76.pck",
+   "file": "ponte_77.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_76.pck",
+   "file": "ponte_77.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_76.pck",
-   "sha256": "2127347c3ea63802381d4b1c794318058cdbd2756e71638ee19b9aaef9349c2e",
-   "byte": 74068428,
-   "elenco": "patch_windows_76.txt"
+   "file": "patch_windows_77.pck",
+   "sha256": "1b600f806518326f7a54d3d1b05aface0556fbc5b099704f9f3dffb164da0844",
+   "byte": 74068908,
+   "elenco": "patch_windows_77.txt"
   },
   "android": {
-   "file": "patch_android_76.pck",
-   "sha256": "2127347c3ea63802381d4b1c794318058cdbd2756e71638ee19b9aaef9349c2e",
-   "byte": 74068428,
-   "elenco": "patch_android_76.txt"
+   "file": "patch_android_77.pck",
+   "sha256": "1b600f806518326f7a54d3d1b05aface0556fbc5b099704f9f3dffb164da0844",
+   "byte": 74068908,
+   "elenco": "patch_android_77.txt"
   }
  },
  "completo": {
