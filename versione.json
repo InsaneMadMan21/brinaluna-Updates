@@ -1,33 +1,33 @@
 {
- "build": 74,
- "nome": "0.7.63",
+ "build": 75,
+ "nome": "0.7.64",
  "base": 11,
  "motore": "4.7",
- "note": "Gli aggiornamenti funzionano anche con una connessione lenta: riprendono da dove erano e scaricano solo i file cambiati. Meno scatti attraversando la valle; acqua più leggera in qualità media e bassa.",
+ "note": "Il terreno è più leggero in qualità media e bassa, con lo stesso aspetto. La valle si apre un po' prima.",
  "patch": {
   "windows": {
-   "file": "ponte_74.pck",
+   "file": "ponte_75.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_74.pck",
+   "file": "ponte_75.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_74.pck",
-   "sha256": "e285cceb2590837d228c8e6b2c2e35d7264dc548460086cbfa18ae5211541077",
-   "byte": 73795276,
-   "elenco": "patch_windows_74.txt"
+   "file": "patch_windows_75.pck",
+   "sha256": "36188d9ef0d8d3c5284933a13635c76c7c470d0374c238637ef64a1734f65ea1",
+   "byte": 74064844,
+   "elenco": "patch_windows_75.txt"
   },
   "android": {
-   "file": "patch_android_74.pck",
-   "sha256": "e285cceb2590837d228c8e6b2c2e35d7264dc548460086cbfa18ae5211541077",
-   "byte": 73795276,
-   "elenco": "patch_android_74.txt"
+   "file": "patch_android_75.pck",
+   "sha256": "36188d9ef0d8d3c5284933a13635c76c7c470d0374c238637ef64a1734f65ea1",
+   "byte": 74064844,
+   "elenco": "patch_android_75.txt"
   }
  },
  "completo": {
