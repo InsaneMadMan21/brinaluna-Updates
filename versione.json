@@ -1,19 +1,19 @@
 {
- "build": 68,
- "nome": "0.7.57",
+ "build": 69,
+ "nome": "0.7.58",
  "base": 11,
  "motore": "4.7",
- "note": "Corretto il blocco dopo aver consegnato la fiala a Mirela; tolto il messaggio di fine capitolo.",
+ "note": "In corsa gli stivali della Valchiria non attraversano più la gonna e i capelli si scostano dalle braccia, su PC e telefono.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "9143fa6fadfa985250a09395566fc1355910ed845689bb9fc47b25d16e544d14",
-   "byte": 73727828
+   "sha256": "be244b1b90b6b14ae0fdd4e19337503629027ee247e6e9ae6c44d2b950e8d5e3",
+   "byte": 73731028
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "9143fa6fadfa985250a09395566fc1355910ed845689bb9fc47b25d16e544d14",
-   "byte": 73727828
+   "sha256": "be244b1b90b6b14ae0fdd4e19337503629027ee247e6e9ae6c44d2b950e8d5e3",
+   "byte": 73731028
   }
  },
  "completo": {
