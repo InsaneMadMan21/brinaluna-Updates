@@ -1,19 +1,19 @@
 {
- "build": 67,
- "nome": "0.7.56",
+ "build": 68,
+ "nome": "0.7.57",
  "base": 11,
  "motore": "4.7",
- "note": "Il nuovo modello della Valchiria arriva anche su Android, con capelli e gonna che si muovono.",
+ "note": "Corretto il blocco dopo aver consegnato la fiala a Mirela; tolto il messaggio di fine capitolo.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "5b1806af55ddf072cf74d662cc9428bc4a5a78efa1cdc65a1e7d6ab6c3bc9dcf",
-   "byte": 73728804
+   "sha256": "9143fa6fadfa985250a09395566fc1355910ed845689bb9fc47b25d16e544d14",
+   "byte": 73727828
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "5b1806af55ddf072cf74d662cc9428bc4a5a78efa1cdc65a1e7d6ab6c3bc9dcf",
-   "byte": 73728804
+   "sha256": "9143fa6fadfa985250a09395566fc1355910ed845689bb9fc47b25d16e544d14",
+   "byte": 73727828
   }
  },
  "completo": {
