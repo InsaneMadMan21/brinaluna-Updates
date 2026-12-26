@@ -1,19 +1,19 @@
 {
- "build": 71,
- "nome": "0.7.60",
+ "build": 72,
+ "nome": "0.7.61",
  "base": 11,
  "motore": "4.7",
- "note": "I piedi di nemici e abitanti ora poggiano piatti a terra. Da vicino i nemici seguono anche pendii e gradini.",
+ "note": "Ora il colpo si carica anche camminando e correndo.",
  "patch": {
   "windows": {
    "file": "patch_windows.pck",
-   "sha256": "a6997605784d42d66377178e76064a24d894426e5e7f2b0c789584210a247e1f",
-   "byte": 73746468
+   "sha256": "1417a381c168b50f78e409baf27f27b28355693eaf663fcfc21eea285a3b13a3",
+   "byte": 73747732
   },
   "android": {
    "file": "patch_android.pck",
-   "sha256": "a6997605784d42d66377178e76064a24d894426e5e7f2b0c789584210a247e1f",
-   "byte": 73746468
+   "sha256": "1417a381c168b50f78e409baf27f27b28355693eaf663fcfc21eea285a3b13a3",
+   "byte": 73747732
   }
  },
  "completo": {
