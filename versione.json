@@ -1,33 +1,33 @@
 {
- "build": 84,
- "nome": "0.7.73",
+ "build": 85,
+ "nome": "0.7.74",
  "base": 11,
  "motore": "4.7",
- "note": "Stanze di prova nell'arena: una porta per ogni cosa già fatta, con le istruzioni e la risposta «Va bene» o «Non va». Otto stili di combattimento, uno per tipo di arma, scudo e magia compresi, e la balestra a una mano. Chi ha già una partita può ridistribuire i punti una volta gratis.",
+ "note": "Bacchetta, arco e balestra tirano anche in movimento. Bombe e lacci si mirano tenendo premuto il tasto. Sei elementi con debolezze e simboli nuovi. Nella vendita si vede cosa è in uso, nelle ricette i tuoi materiali. L'elmo si nasconde dallo zaino.",
  "patch": {
   "windows": {
-   "file": "ponte_84.pck",
+   "file": "ponte_85.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_84.pck",
+   "file": "ponte_85.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_84.pck",
-   "sha256": "234f2cc98a76ace72cd9a8b05075d833f1979f7c697d5f849630f7dd1ba430d3",
-   "byte": 74491068,
-   "elenco": "patch_windows_84.txt"
+   "file": "patch_windows_85.pck",
+   "sha256": "4a004af2e48b5089ba3299d9607f49f2eefbda8c96ad5cef0f76fb6d8a3c53de",
+   "byte": 74536788,
+   "elenco": "patch_windows_85.txt"
   },
   "android": {
-   "file": "patch_android_84.pck",
-   "sha256": "234f2cc98a76ace72cd9a8b05075d833f1979f7c697d5f849630f7dd1ba430d3",
-   "byte": 74491068,
-   "elenco": "patch_android_84.txt"
+   "file": "patch_android_85.pck",
+   "sha256": "4a004af2e48b5089ba3299d9607f49f2eefbda8c96ad5cef0f76fb6d8a3c53de",
+   "byte": 74536788,
+   "elenco": "patch_android_85.txt"
   }
  },
  "completo": {
