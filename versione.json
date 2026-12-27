@@ -1,33 +1,33 @@
 {
- "build": 81,
- "nome": "0.7.70",
+ "build": 82,
+ "nome": "0.7.71",
  "base": 11,
  "motore": "4.7",
- "note": "Cinque partite salvate, scelta della difficoltà, vendita dai mercanti. Le armi e i gioielli doppi restano nello zaino. Nell'arena: armature, due armi, arco, lanci, evocazione e una palestra per il movimento.",
+ "note": "Arena: con «Prova subito» armi, due pugnali, armature, elmo, lanci e abilità si provano con un tocco. Armature ed elmo si vedono addosso. Nello zaino si legge cosa può stare nella mano sinistra.",
  "patch": {
   "windows": {
-   "file": "ponte_81.pck",
+   "file": "ponte_82.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_81.pck",
+   "file": "ponte_82.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_81.pck",
-   "sha256": "b601a528d5532ece50f8aae1481d32ec7024e2bd1dd4d357af31359d19ec3095",
-   "byte": 74336480,
-   "elenco": "patch_windows_81.txt"
+   "file": "patch_windows_82.pck",
+   "sha256": "8eec659c261d41b8bbfcdabf3e576a8560b3edeb836e9df79a632c0ee07da5f2",
+   "byte": 74353036,
+   "elenco": "patch_windows_82.txt"
   },
   "android": {
-   "file": "patch_android_81.pck",
-   "sha256": "b601a528d5532ece50f8aae1481d32ec7024e2bd1dd4d357af31359d19ec3095",
-   "byte": 74336480,
-   "elenco": "patch_android_81.txt"
+   "file": "patch_android_82.pck",
+   "sha256": "8eec659c261d41b8bbfcdabf3e576a8560b3edeb836e9df79a632c0ee07da5f2",
+   "byte": 74353036,
+   "elenco": "patch_android_82.txt"
   }
  },
  "completo": {
