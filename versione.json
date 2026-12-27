@@ -1,33 +1,33 @@
 {
- "build": 82,
- "nome": "0.7.71",
+ "build": 83,
+ "nome": "0.7.72",
  "base": 11,
  "motore": "4.7",
- "note": "Arena: con «Prova subito» armi, due pugnali, armature, elmo, lanci e abilità si provano con un tocco. Armature ed elmo si vedono addosso. Nello zaino si legge cosa può stare nella mano sinistra.",
+ "note": "Bottega: dopo una vendita il pulsante non passa più da solo a un'altra cosa né a riprendere quella venduta, e le monete restano.",
  "patch": {
   "windows": {
-   "file": "ponte_82.pck",
+   "file": "ponte_83.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_82.pck",
+   "file": "ponte_83.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_82.pck",
-   "sha256": "8eec659c261d41b8bbfcdabf3e576a8560b3edeb836e9df79a632c0ee07da5f2",
-   "byte": 74353036,
-   "elenco": "patch_windows_82.txt"
+   "file": "patch_windows_83.pck",
+   "sha256": "a35d4e10cb20f9de381081251b4b59d03c6c0984dee1547880ad23a9e905935f",
+   "byte": 74353484,
+   "elenco": "patch_windows_83.txt"
   },
   "android": {
-   "file": "patch_android_82.pck",
-   "sha256": "8eec659c261d41b8bbfcdabf3e576a8560b3edeb836e9df79a632c0ee07da5f2",
-   "byte": 74353036,
-   "elenco": "patch_android_82.txt"
+   "file": "patch_android_83.pck",
+   "sha256": "a35d4e10cb20f9de381081251b4b59d03c6c0984dee1547880ad23a9e905935f",
+   "byte": 74353484,
+   "elenco": "patch_android_83.txt"
   }
  },
  "completo": {
