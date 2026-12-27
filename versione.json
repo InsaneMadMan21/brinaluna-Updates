@@ -1,33 +1,33 @@
 {
- "build": 79,
- "nome": "0.7.68",
+ "build": 80,
+ "nome": "0.7.69",
  "base": 11,
  "motore": "4.7",
- "note": "Corretti i danni: Furia dà davvero il 15%, i tiri dei nemici non contano più il livello due volte, fuoco e veleno fanno sempre il loro danno. L'aura di vigore vale anche per la magia.",
+ "note": "Partite salvate più sicure: se un aggiornamento toglie o sposta qualcosa, missioni, oggetti e punti non si perdono. Se il file si rovina, si riparte dalla copia buona.",
  "patch": {
   "windows": {
-   "file": "ponte_79.pck",
+   "file": "ponte_80.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_79.pck",
+   "file": "ponte_80.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_79.pck",
-   "sha256": "95f3dd7971a057b2033df25b352134aa9220a4fb6164f2cf2c095c56e0b72c3f",
-   "byte": 74084628,
-   "elenco": "patch_windows_79.txt"
+   "file": "patch_windows_80.pck",
+   "sha256": "f1d9ee9a046cf3c96f90028db5b0678cd97f3dc6ae1a47c4617246be768fbd12",
+   "byte": 74092644,
+   "elenco": "patch_windows_80.txt"
   },
   "android": {
-   "file": "patch_android_79.pck",
-   "sha256": "95f3dd7971a057b2033df25b352134aa9220a4fb6164f2cf2c095c56e0b72c3f",
-   "byte": 74084628,
-   "elenco": "patch_android_79.txt"
+   "file": "patch_android_80.pck",
+   "sha256": "f1d9ee9a046cf3c96f90028db5b0678cd97f3dc6ae1a47c4617246be768fbd12",
+   "byte": 74092644,
+   "elenco": "patch_android_80.txt"
   }
  },
  "completo": {
