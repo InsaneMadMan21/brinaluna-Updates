@@ -1,33 +1,33 @@
 {
- "build": 88,
- "nome": "0.7.77",
+ "build": 89,
+ "nome": "0.7.78",
  "base": 11,
  "motore": "4.7",
- "note": "Cavalcature, carri, barche e mezzi volanti in versione semplice, da provare nell'arena: stanza «Cavalcature e mezzi».",
+ "note": "Nuova stanza di prova «Le due rive»: il percorso completo, da sola o con la compagna. La guida spiega i comandi nascosti, la pausa dice quando hai salvato, le stanze di prova si usano anche dal controller. Corretti un tasto a schermo che restava premuto dopo la pausa e i bordi dell'arena.",
  "patch": {
   "windows": {
-   "file": "ponte_88.pck",
+   "file": "ponte_89.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_88.pck",
+   "file": "ponte_89.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_88.pck",
-   "sha256": "fbc5f5a0f9a00ee54f20ffb8aef5afb9fafd05107126b3d5375f1259dfe15a0b",
-   "byte": 74895076,
-   "elenco": "patch_windows_88.txt"
+   "file": "patch_windows_89.pck",
+   "sha256": "094e097af312b3bd53b61bbdec4de3b6f1cbf05953d0d3bb0eccc97582b0e24a",
+   "byte": 74902372,
+   "elenco": "patch_windows_89.txt"
   },
   "android": {
-   "file": "patch_android_88.pck",
-   "sha256": "fbc5f5a0f9a00ee54f20ffb8aef5afb9fafd05107126b3d5375f1259dfe15a0b",
-   "byte": 74895076,
-   "elenco": "patch_android_88.txt"
+   "file": "patch_android_89.pck",
+   "sha256": "094e097af312b3bd53b61bbdec4de3b6f1cbf05953d0d3bb0eccc97582b0e24a",
+   "byte": 74902372,
+   "elenco": "patch_android_89.txt"
   }
  },
  "completo": {
