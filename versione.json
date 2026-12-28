@@ -1,33 +1,33 @@
 {
- "build": 93,
- "nome": "0.8.2",
+ "build": 94,
+ "nome": "0.8.3",
  "base": 91,
  "motore": "4.7",
- "note": "Una terza visuale da provare, alle spalle e da vicino: Opzioni, Gioco, Visuale. Il gioco non si ferma più quando compare il primo mago. Le altre visuali non cambiano.",
+ "note": "Partita di prova: dal menu, la valle con tutte le meccaniche nuove e un salvataggio a parte. Meno letture mentre si attraversa la valle. Icona nuova della finestra; per quella del gioco e dell'app bisogna esportare di nuovo.",
  "patch": {
   "windows": {
-   "file": "ponte_93.pck",
+   "file": "ponte_94.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_93.pck",
+   "file": "ponte_94.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_93.pck",
-   "sha256": "7b039b13a18b019c1ab055decb920849f9f9f1a005348f1e6b16379660e69be2",
-   "byte": 487308,
-   "elenco": "patch_windows_93.txt"
+   "file": "patch_windows_94.pck",
+   "sha256": "7fc6fb2c802ee79b08a318fade7e9774fa994024a0df0c161314eac6206e2e00",
+   "byte": 1808956,
+   "elenco": "patch_windows_94.txt"
   },
   "android": {
-   "file": "patch_android_93.pck",
-   "sha256": "7b039b13a18b019c1ab055decb920849f9f9f1a005348f1e6b16379660e69be2",
-   "byte": 487308,
-   "elenco": "patch_android_93.txt"
+   "file": "patch_android_94.pck",
+   "sha256": "7fc6fb2c802ee79b08a318fade7e9774fa994024a0df0c161314eac6206e2e00",
+   "byte": 1808956,
+   "elenco": "patch_android_94.txt"
   }
  },
  "completo": {
