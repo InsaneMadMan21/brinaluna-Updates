@@ -1,35 +1,10 @@
 {
- "build": 90,
- "nome": "0.7.79",
- "base": 11,
+ "build": 91,
+ "nome": "0.8.0",
+ "base": 91,
  "motore": "4.7",
- "note": "Interfaccia più chiara: mappa con botteghe, statue e chi cura (tasto M), diario con il tasto L, audio con N. In battaglia si legge a cosa è debole il nemico e cosa hai addosso. Guida più completa. Ora i nemici vedono e sentono: di spalle e in silenzio non ti notano, e puoi rubare. La pioggia bagna e ogni campione ha un potere.",
- "patch": {
-  "windows": {
-   "file": "ponte_90.pck",
-   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
-   "byte": 15332
-  },
-  "android": {
-   "file": "ponte_90.pck",
-   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
-   "byte": 15332
-  }
- },
- "intera": {
-  "windows": {
-   "file": "patch_windows_90.pck",
-   "sha256": "78cfd28a132cbb5ec1a58c0bbf390ca4120eb616a018b09668a628452c89a703",
-   "byte": 74913508,
-   "elenco": "patch_windows_90.txt"
-  },
-  "android": {
-   "file": "patch_android_90.pck",
-   "sha256": "78cfd28a132cbb5ec1a58c0bbf390ca4120eb616a018b09668a628452c89a703",
-   "byte": 74913508,
-   "elenco": "patch_android_90.txt"
-  }
- },
+ "note": "Texture dei personaggi più leggere, scatto al primo mago corretto. Da qui il gioco si reinstalla una volta: le partite restano.",
+ "patch": {},
  "completo": {
   "windows": "https://github.com/InsaneMadMan21/brinaluna-Updates",
   "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"
