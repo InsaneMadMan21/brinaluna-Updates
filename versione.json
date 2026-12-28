@@ -1,33 +1,33 @@
 {
- "build": 89,
- "nome": "0.7.78",
+ "build": 90,
+ "nome": "0.7.79",
  "base": 11,
  "motore": "4.7",
- "note": "Nuova stanza di prova «Le due rive»: il percorso completo, da sola o con la compagna. La guida spiega i comandi nascosti, la pausa dice quando hai salvato, le stanze di prova si usano anche dal controller. Corretti un tasto a schermo che restava premuto dopo la pausa e i bordi dell'arena.",
+ "note": "Interfaccia più chiara: mappa con botteghe, statue e chi cura (tasto M), diario con il tasto L, audio con N. In battaglia si legge a cosa è debole il nemico e cosa hai addosso. Guida più completa. Ora i nemici vedono e sentono: di spalle e in silenzio non ti notano, e puoi rubare. La pioggia bagna e ogni campione ha un potere.",
  "patch": {
   "windows": {
-   "file": "ponte_89.pck",
+   "file": "ponte_90.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_89.pck",
+   "file": "ponte_90.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_89.pck",
-   "sha256": "094e097af312b3bd53b61bbdec4de3b6f1cbf05953d0d3bb0eccc97582b0e24a",
-   "byte": 74902372,
-   "elenco": "patch_windows_89.txt"
+   "file": "patch_windows_90.pck",
+   "sha256": "78cfd28a132cbb5ec1a58c0bbf390ca4120eb616a018b09668a628452c89a703",
+   "byte": 74913508,
+   "elenco": "patch_windows_90.txt"
   },
   "android": {
-   "file": "patch_android_89.pck",
-   "sha256": "094e097af312b3bd53b61bbdec4de3b6f1cbf05953d0d3bb0eccc97582b0e24a",
-   "byte": 74902372,
-   "elenco": "patch_android_89.txt"
+   "file": "patch_android_90.pck",
+   "sha256": "78cfd28a132cbb5ec1a58c0bbf390ca4120eb616a018b09668a628452c89a703",
+   "byte": 74913508,
+   "elenco": "patch_android_90.txt"
   }
  },
  "completo": {
