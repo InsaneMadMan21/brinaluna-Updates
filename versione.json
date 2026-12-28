@@ -1,10 +1,35 @@
 {
- "build": 91,
- "nome": "0.8.0",
+ "build": 92,
+ "nome": "0.8.1",
  "base": 91,
  "motore": "4.7",
- "note": "Texture dei personaggi più leggere, scatto al primo mago corretto. Da qui il gioco si reinstalla una volta: le partite restano.",
- "patch": {},
+ "note": "Visuale in terza persona, da provare: si sceglie in Opzioni, Gioco, Visuale. Dall'alto non cambia niente.",
+ "patch": {
+  "windows": {
+   "file": "ponte_92.pck",
+   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
+   "byte": 15332
+  },
+  "android": {
+   "file": "ponte_92.pck",
+   "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
+   "byte": 15332
+  }
+ },
+ "intera": {
+  "windows": {
+   "file": "patch_windows_92.pck",
+   "sha256": "c690913b93e260c2b564d11296ce255bd2866145ef3b06943a7fafc25c362394",
+   "byte": 427852,
+   "elenco": "patch_windows_92.txt"
+  },
+  "android": {
+   "file": "patch_android_92.pck",
+   "sha256": "c690913b93e260c2b564d11296ce255bd2866145ef3b06943a7fafc25c362394",
+   "byte": 427852,
+   "elenco": "patch_android_92.txt"
+  }
+ },
  "completo": {
   "windows": "https://github.com/InsaneMadMan21/brinaluna-Updates",
   "android": "https://github.com/InsaneMadMan21/brinaluna-Updates"
