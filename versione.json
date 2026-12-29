@@ -1,33 +1,33 @@
 {
- "build": 94,
- "nome": "0.8.3",
+ "build": 95,
+ "nome": "0.8.4",
  "base": 91,
  "motore": "4.7",
- "note": "Partita di prova: dal menu, la valle con tutte le meccaniche nuove e un salvataggio a parte. Meno letture mentre si attraversa la valle. Icona nuova della finestra; per quella del gioco e dell'app bisogna esportare di nuovo.",
+ "note": "Il sistema RPG nuovo. Danni di più tipi con le loro difese, livelli fino a 100, abilità con i gradi, oggetti a sorte con cinque rarità, combo con i movimenti, nemici più resistenti, difficoltà da cambiare in partita. Nella valle si trovano molti più oggetti, si nuota nel Lago Specchio, ci sono barca, cavallo, baule e maestro d'armi. Perdendo, metà delle monete resta a terra e si riprende.",
  "patch": {
   "windows": {
-   "file": "ponte_94.pck",
+   "file": "ponte_95.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_94.pck",
+   "file": "ponte_95.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_94.pck",
-   "sha256": "7fc6fb2c802ee79b08a318fade7e9774fa994024a0df0c161314eac6206e2e00",
-   "byte": 1808956,
-   "elenco": "patch_windows_94.txt"
+   "file": "patch_windows_95.pck",
+   "sha256": "690a86b1b2bf1116fb1e0a55e034c2e3c6318fbe4f4453e7ad513a91bfc96446",
+   "byte": 2539752,
+   "elenco": "patch_windows_95.txt"
   },
   "android": {
-   "file": "patch_android_94.pck",
-   "sha256": "7fc6fb2c802ee79b08a318fade7e9774fa994024a0df0c161314eac6206e2e00",
-   "byte": 1808956,
-   "elenco": "patch_android_94.txt"
+   "file": "patch_android_95.pck",
+   "sha256": "690a86b1b2bf1116fb1e0a55e034c2e3c6318fbe4f4453e7ad513a91bfc96446",
+   "byte": 2539752,
+   "elenco": "patch_android_95.txt"
   }
  },
  "completo": {
