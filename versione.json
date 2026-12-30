@@ -1,33 +1,33 @@
 {
- "build": 96,
- "nome": "0.8.5",
+ "build": 97,
+ "nome": "0.8.6",
  "base": 91,
  "motore": "4.7",
- "note": "Riparato il gioco sulle app esportate dopo la 0.8.0: interfaccia, comandi a schermo, musica e schermo intero tornano a posto. Il resto è uguale alla 0.8.4.",
+ "note": "Terza persona: ora è la visuale principale su PC, con cielo, paesaggio lontano, case e dungeon chiusi, e il tasto H per restare su un nemico. La vista dall'alto resta: Opzioni, Gioco, Visuale. Tre stili nuovi: armi pesanti, lame corte e bacchetta; si provano nell'arena, stanza «Tre stili a confronto». Lezioni nei primi minuti di una partita nuova, più oggetti nelle botteghe, scorciatoie nella Cripta e nella Miniera, parata «premi una volta» e forza della vibrazione nelle Opzioni.",
  "patch": {
   "windows": {
-   "file": "ponte_96.pck",
+   "file": "ponte_97.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   },
   "android": {
-   "file": "ponte_96.pck",
+   "file": "ponte_97.pck",
    "sha256": "1bb2660baceffa07ff154973c54ecbca7102c89da170574029d3588476c1beac",
    "byte": 15332
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_96.pck",
-   "sha256": "11c798d1c15e2f2b90567861f8600115d78f26a13549cfad06ec48d6dbd28428",
-   "byte": 2574476,
-   "elenco": "patch_windows_96.txt"
+   "file": "patch_windows_97.pck",
+   "sha256": "c86edbbf1c3841555b4302e9f3e8c553c1d49d7d9126320296a2e3d3a92c580c",
+   "byte": 4087532,
+   "elenco": "patch_windows_97.txt"
   },
   "android": {
-   "file": "patch_android_96.pck",
-   "sha256": "11c798d1c15e2f2b90567861f8600115d78f26a13549cfad06ec48d6dbd28428",
-   "byte": 2574476,
-   "elenco": "patch_android_96.txt"
+   "file": "patch_android_97.pck",
+   "sha256": "8fbe1bd4626e12ef918cbc8524df26282b769ce44c75c2cc1735eb0e75149e2e",
+   "byte": 4087532,
+   "elenco": "patch_android_97.txt"
   }
  },
  "completo": {
