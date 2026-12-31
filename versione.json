@@ -1,33 +1,33 @@
 {
- "build": 99,
- "nome": "0.8.8",
+ "build": 100,
+ "nome": "0.8.9",
  "base": 91,
  "motore": "4.7",
- "note": "Nella pagina Personaggio, premendo su una maestria si vedono i suoi bonus, quanti colpi della combo sai fare, le combo con i movimenti e quello che dà ogni grado.",
+ "note": "Nuovo volto della Valchiria: occhi più grandi e dorati, ciglia, naso e bocca ridisegnati.",
  "patch": {
   "windows": {
-   "file": "ponte_99.pck",
+   "file": "ponte_100.pck",
    "sha256": "b3019a027e31dac18305a5433a7c9201a21cb311253c96141e37d6301ec90fb9",
    "byte": 15396
   },
   "android": {
-   "file": "ponte_99.pck",
+   "file": "ponte_100.pck",
    "sha256": "b3019a027e31dac18305a5433a7c9201a21cb311253c96141e37d6301ec90fb9",
    "byte": 15396
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_99.pck",
-   "sha256": "1761c7c1091e951baaa8292987a3c09c1605dde160680fba744e5e6938d18632",
-   "byte": 4300408,
-   "elenco": "patch_windows_99.txt"
+   "file": "patch_windows_100.pck",
+   "sha256": "b1c8fe587585222bf625cbdf80fbe383f585d6d5f823ca56a46bc872c8bac944",
+   "byte": 4309252,
+   "elenco": "patch_windows_100.txt"
   },
   "android": {
-   "file": "patch_android_99.pck",
-   "sha256": "e155aa57802b05ce9eed3f59ce31f0be57206e3db587929df5220639f854989a",
-   "byte": 4300408,
-   "elenco": "patch_android_99.txt"
+   "file": "patch_android_100.pck",
+   "sha256": "06cbb1f308046a79db454f9ffc35e82b75b2644b5b07ee6627de57e165b60a30",
+   "byte": 4309252,
+   "elenco": "patch_android_100.txt"
   }
  },
  "completo": {
