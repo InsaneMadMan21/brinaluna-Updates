@@ -1,33 +1,33 @@
 {
- "build": 98,
- "nome": "0.8.7",
+ "build": 99,
+ "nome": "0.8.8",
  "base": 91,
  "motore": "4.7",
- "note": "Interfaccia nuova: zaino, bottega, personaggio, abilità, diario, mappa e schermata di gioco. Le pagine non si richiudono più da sole. Tutti gli stili di combattimento sono più diversi: mani nude, una mano, scudo, due lame, bastone, arco e balestra; si provano nelle stanze dell'arena. Le botteghe comprano e vendono materiali, gemme e rune. Una piccola zona di prova a est della valle. I capitoli, da provare nella Partita di prova.",
+ "note": "Nella pagina Personaggio, premendo su una maestria si vedono i suoi bonus, quanti colpi della combo sai fare, le combo con i movimenti e quello che dà ogni grado.",
  "patch": {
   "windows": {
-   "file": "ponte_98.pck",
+   "file": "ponte_99.pck",
    "sha256": "b3019a027e31dac18305a5433a7c9201a21cb311253c96141e37d6301ec90fb9",
    "byte": 15396
   },
   "android": {
-   "file": "ponte_98.pck",
+   "file": "ponte_99.pck",
    "sha256": "b3019a027e31dac18305a5433a7c9201a21cb311253c96141e37d6301ec90fb9",
    "byte": 15396
   }
  },
  "intera": {
   "windows": {
-   "file": "patch_windows_98.pck",
-   "sha256": "8aa94804e1aee214cf738d6d7c277cefbf1e8751014c1253d91fb776a22b8b97",
-   "byte": 4292828,
-   "elenco": "patch_windows_98.txt"
+   "file": "patch_windows_99.pck",
+   "sha256": "1761c7c1091e951baaa8292987a3c09c1605dde160680fba744e5e6938d18632",
+   "byte": 4300408,
+   "elenco": "patch_windows_99.txt"
   },
   "android": {
-   "file": "patch_android_98.pck",
-   "sha256": "92ff130e347f7d21ba78a6e4a0a2157d58e828943c2dcc82979e13360093275e",
-   "byte": 4292828,
-   "elenco": "patch_android_98.txt"
+   "file": "patch_android_99.pck",
+   "sha256": "e155aa57802b05ce9eed3f59ce31f0be57206e3db587929df5220639f854989a",
+   "byte": 4300408,
+   "elenco": "patch_android_99.txt"
   }
  },
  "completo": {
